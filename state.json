@@ -237,9 +237,17 @@
       "r9M6WVhrUfXJL9mV8VmbDBALoXjYrJrDcvb4SiBHCNu4DtJRH2GN7sXFwzbdBiNJmSNx35k8nTqJZ1E2a5zsfv7",
       "zM8MFwfdvDmYC3RgATiqekC5K8UbwG7BvsqMKezd7ax6USfJSX2M7iSjMcLpYJHi4dCmXWyocFE4E7SrcGruPU2",
       "5KAuk8JRyDN1JWwTfN7KTEbtpBMeGWKvhua5baUySXPqFwK7RaaDXrPJ9pifdBTLX3oeUHJ4j92SUcbjpSBMDvsX",
-      "Jqs3B1uZppkr8vRFhBGfmAzeaYVfBmYr4oLMqJ1ysz3g8JztnBGnCJYRGgiR2wZAiTCQkgUFJfFEji71BSu8iWv"
+      "Jqs3B1uZppkr8vRFhBGfmAzeaYVfBmYr4oLMqJ1ysz3g8JztnBGnCJYRGgiR2wZAiTCQkgUFJfFEji71BSu8iWv",
+      "3dani7ATHs1Qmg6E1cgHHrAURdmnFDnf2tzT9zDPoS5YdqdcXNjaNiJzL1hBsEJ7YQuW819gkXskAf3bXmtXUbda"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 5566.471719639225,
+        "tokenAmount": 429894.036332386,
+        "txHash": "3dani7ATHs1Qmg6E1cgHHrAURdmnFDnf2tzT9zDPoS5YdqdcXNjaNiJzL1hBsEJ7YQuW819gkXskAf3bXmtXUbda",
+        "timestamp": "2026-11-28T22:30:40Z"
+      }
+    ]
   },
   "SHIB": {
     "initialized": true,
@@ -1524,7 +1532,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x9eb61d4c5ae672d222982883e9cf04b513f11c0e2b1ed8053a397ebaebe3bddd",
       "0x71f449511351c913742431b363de49115440eba6db146d2a6307a9e802864a50",
       "0x829409d19aa527052c3f85c2f3e0955f851466ace2f80d994dfc12855fa9195a",
       "0x91e5ac967c9fd289a81e8d0f433af598a7c5b62ffa2176b6d0170a29e56273fe",
@@ -1823,9 +1830,17 @@
       "0xa279464943e821944b6f2db3b19a8cb899a6097b65a7d25384bc84e7a0691740",
       "0xc972cc2908248b2de32087e114dfd40e03e93579f20535bcef7e6d7bf4145d7b",
       "0x6bb5348ecb1302b6a435dcc0dc654a0b165b126198ca8442dd622977a2530b59",
-      "0x1e90641117fd2c257738499f235634607e67a659bafe5f8d357c222c35562716"
+      "0x1e90641117fd2c257738499f235634607e67a659bafe5f8d357c222c35562716",
+      "0x9ec0c4eb57c1db2ca377bbb7aaccfa84bf4df893a1ff1f556e6d498a929f50a9"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 10217.5662826761,
+        "tokenAmount": 3027052018.09599,
+        "txHash": "0x9ec0c4eb57c1db2ca377bbb7aaccfa84bf4df893a1ff1f556e6d498a929f50a9",
+        "timestamp": "2026-11-28T22:30:11Z"
+      }
+    ]
   },
   "ELON": {
     "initialized": true,
