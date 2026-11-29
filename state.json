@@ -240,14 +240,7 @@
       "Jqs3B1uZppkr8vRFhBGfmAzeaYVfBmYr4oLMqJ1ysz3g8JztnBGnCJYRGgiR2wZAiTCQkgUFJfFEji71BSu8iWv",
       "3dani7ATHs1Qmg6E1cgHHrAURdmnFDnf2tzT9zDPoS5YdqdcXNjaNiJzL1hBsEJ7YQuW819gkXskAf3bXmtXUbda"
     ],
-    "pending": [
-      {
-        "usd": 5566.471719639225,
-        "tokenAmount": 429894.036332386,
-        "txHash": "3dani7ATHs1Qmg6E1cgHHrAURdmnFDnf2tzT9zDPoS5YdqdcXNjaNiJzL1hBsEJ7YQuW819gkXskAf3bXmtXUbda",
-        "timestamp": "2026-11-28T22:30:40Z"
-      }
-    ]
+    "pending": []
   },
   "SHIB": {
     "initialized": true,
@@ -1833,14 +1826,7 @@
       "0x3b0b84b5cb2c462d5625c21018cb20c348cc47027471d4950150db4a7ac4f6be",
       "0xbe9484a1aebd6ede209d92b36a29a5a042bf451c7d381053458df1d709032423"
     ],
-    "pending": [
-      {
-        "usd": 10217.5662826761,
-        "tokenAmount": 3027052018.09599,
-        "txHash": "0x9ec0c4eb57c1db2ca377bbb7aaccfa84bf4df893a1ff1f556e6d498a929f50a9",
-        "timestamp": "2026-11-28T22:30:11Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
