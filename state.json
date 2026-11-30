@@ -1836,14 +1836,7 @@
       "0xe912379a85cee492f1daec47d5d8e7d6875edb8694bf9195011f985d3483bc2c",
       "0x3739ed5ba92684978e1c2b666b8ad6b626f6bd4a3d056927d5129cd86612ae58"
     ],
-    "pending": [
-      {
-        "usd": 6647.40448565319,
-        "tokenAmount": 1897215825.53456,
-        "txHash": "0x3739ed5ba92684978e1c2b666b8ad6b626f6bd4a3d056927d5129cd86612ae58",
-        "timestamp": "2026-11-30T12:45:35Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
@@ -2691,9 +2684,18 @@
       "0x1681fd85ff595692177198045b7f84c0e633f7328ede601eb5944c885a1511b0",
       "0xca94ad3fd18803c4ecac72ddc74589e06e353cc6d5fed3ef338445e71604b788",
       "0x521d559eae387f1321ee1230d64d31633edc448206542a8b0b50252cf4a6fef9",
-      "0x875aa869f71cafdc67c1f7be2b8f2090c2c1e755fdc3654857685ea66860768c"
+      "0x875aa869f71cafdc67c1f7be2b8f2090c2c1e755fdc3654857685ea66860768c",
+      "0x323de982ab0f183eeaa73c990d338dfb8fd406cd4c9b9294945f2f2dded057ba",
+      "0xead9fbe791f1ee1f248f7a43f9df6f4f60849067d8de57d8b7ada04da64b9fc7"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 4589.13617602122,
+        "tokenAmount": 1692768.48428598,
+        "txHash": "0xead9fbe791f1ee1f248f7a43f9df6f4f60849067d8de57d8b7ada04da64b9fc7",
+        "timestamp": "2026-11-30T18:47:35Z"
+      }
+    ]
   },
   "LUMIA": {
     "initialized": true,
