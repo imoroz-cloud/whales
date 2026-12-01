@@ -1,8 +1,8 @@
 {
   "watcherguru": {
     "initialized": true,
-    "lastSeenId": "2127742704188858829",
-    "avgEngagement": 1269.1315797300665,
+    "lastSeenId": "2127765642107576726",
+    "avgEngagement": 1059.4544740677325,
     "lastAlertUnix": 1793196445
   },
   "wublockchain": {
@@ -13,20 +13,20 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2127749942705831936",
-    "avgEngagement": 88.72994786596509,
+    "lastSeenId": "2127765063570161737",
+    "avgEngagement": 83.2831604826182,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
     "initialized": true,
-    "lastSeenId": "2127750844271431768",
-    "avgEngagement": 13.012288909640265,
+    "lastSeenId": "2127753113029202381",
+    "avgEngagement": 29.656021565723726,
     "lastAlertUnix": 1793196454
   },
   "coinmarketcap": {
     "initialized": true,
-    "lastSeenId": "2127689190666100814",
-    "avgEngagement": 76.54414061918595,
+    "lastSeenId": "2127755968414958058",
+    "avgEngagement": 70.68089843343016,
     "lastAlertUnix": 1793174843
   },
   "coingecko": {
@@ -43,14 +43,14 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2127702285358608681",
-    "avgEngagement": 31.763690744042208,
+    "lastSeenId": "2127764637248520500",
+    "avgEngagement": 29.581458116642068,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
     "initialized": true,
-    "lastSeenId": "2127686598712336858",
-    "avgEngagement": 127.26995541337713,
+    "lastSeenId": "2127760558204273140",
+    "avgEngagement": 144.5922781525548,
     "lastAlertUnix": 1793185645
   },
   "hupzy_agent": {
@@ -131,8 +131,8 @@
   },
   "altcoindaily": {
     "initialized": true,
-    "lastSeenId": "2127749807179444496",
-    "avgEngagement": 85.02451187778128,
+    "lastSeenId": "2127763396120756469",
+    "avgEngagement": 71.51715831444689,
     "lastAlertUnix": 1793131647
   },
   "cryptokaleo": {
@@ -176,12 +176,12 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796130463
+    "lastCheckUnix": 1796134072
   },
   "bitcoinarchive": {
     "initialized": true,
-    "lastSeenId": "2127565963369529532",
-    "avgEngagement": 88.67726695481136,
+    "lastSeenId": "2127764625387131378",
+    "avgEngagement": 65.97956297218361,
     "lastAlertUnix": 1793146049
   },
   "zelcore_io": {
@@ -192,8 +192,8 @@
   },
   "coindesk": {
     "initialized": true,
-    "lastSeenId": "2127731454260211873",
-    "avgEngagement": 72.22040706322989,
+    "lastSeenId": "2127765752556257628",
+    "avgEngagement": 61.42799946098264,
     "lastAlertUnix": 1793192882
   },
   "litecoin": {
@@ -210,8 +210,8 @@
   },
   "ashcrypto": {
     "initialized": true,
-    "lastSeenId": "2127747074414580085",
-    "avgEngagement": 329.3651261832167,
+    "lastSeenId": "2127759978438259170",
+    "avgEngagement": 411.4555883282517,
     "lastAlertUnix": 1793189249
   },
   "cryptowendyo": {
@@ -228,8 +228,8 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2127742134753411486",
-    "avgEngagement": 338.89135865110575,
+    "lastSeenId": "2127757105117446615",
+    "avgEngagement": 302.923951055774,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
@@ -262,8 +262,8 @@
   },
   "swapspaceco": {
     "initialized": true,
-    "lastSeenId": "2127418417833521301",
-    "avgEngagement": 3.4910695718369062,
+    "lastSeenId": "2127755613132181848",
+    "avgEngagement": 3.643748700285834,
     "lastAlertUnix": 1790010460
   },
   "coolwallet": {
@@ -487,8 +487,8 @@
   },
   "floki": {
     "initialized": true,
-    "lastSeenId": "2127737884002464019",
-    "avgEngagement": 110.403551758584,
+    "lastSeenId": "2127760879957553497",
+    "avgEngagement": 94.6824862310088,
     "lastAlertUnix": 1793174889
   },
   "runonflux": {
@@ -517,8 +517,8 @@
   },
   "gordongekko": {
     "initialized": true,
-    "lastSeenId": "2127720355913674798",
-    "avgEngagement": 118.50356292507419,
+    "lastSeenId": "2127755368935964865",
+    "avgEngagement": 160.9524940475519,
     "lastAlertUnix": 1793185684
   }
 }
