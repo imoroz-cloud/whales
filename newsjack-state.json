@@ -13,8 +13,8 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2128036653281222660",
-    "avgEngagement": 48.23268471326787,
+    "lastSeenId": "2128051686836936833",
+    "avgEngagement": 50.664015509501255,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796198871
+    "lastCheckUnix": 1796202464
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -204,14 +204,14 @@
   },
   "babydoge": {
     "initialized": true,
-    "lastSeenId": "2128022798631088386",
-    "avgEngagement": 30.552526086609035,
+    "lastSeenId": "2128043717869138196",
+    "avgEngagement": 30.386768260626322,
     "lastAlertUnix": 1792490849
   },
   "ashcrypto": {
     "initialized": true,
-    "lastSeenId": "2128022383391048184",
-    "avgEngagement": 152.478291452352,
+    "lastSeenId": "2128041042633175446",
+    "avgEngagement": 272.9348040166464,
     "lastAlertUnix": 1793189249
   },
   "cryptowendyo": {
@@ -228,8 +228,8 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2128033928833552820",
-    "avgEngagement": 195.31295264855194,
+    "lastSeenId": "2128047770263056616",
+    "avgEngagement": 204.42334679779043,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
@@ -262,8 +262,8 @@
   },
   "swapspaceco": {
     "initialized": true,
-    "lastSeenId": "2127787807267770510",
-    "avgEngagement": 2.550624090200084,
+    "lastSeenId": "2128047750247829768",
+    "avgEngagement": 3.5854368631400586,
     "lastAlertUnix": 1790010460
   },
   "coolwallet": {
@@ -349,8 +349,8 @@
   },
   "onekeyhq": {
     "initialized": true,
-    "lastSeenId": "2128008566837833834",
-    "avgEngagement": 14.075198920102274,
+    "lastSeenId": "2128039213522370881",
+    "avgEngagement": 10.752639244071592,
     "lastAlertUnix": 1791558466
   },
   "cryptorubic": {
@@ -393,8 +393,8 @@
   },
   "coinstoreexc": {
     "initialized": true,
-    "lastSeenId": "2128021348031078723",
-    "avgEngagement": 1.4908314244836447,
+    "lastSeenId": "2128043404525445363",
+    "avgEngagement": 2.8435819971385508,
     "lastAlertUnix": 1792829254
   },
   "bitexly": {
@@ -517,8 +517,8 @@
   },
   "gordongekko": {
     "initialized": true,
-    "lastSeenId": "2128021814798700792",
-    "avgEngagement": 95.13199382081721,
+    "lastSeenId": "2128038800446378453",
+    "avgEngagement": 76.79239567457205,
     "lastAlertUnix": 1793185684
   }
 }
