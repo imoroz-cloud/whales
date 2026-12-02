@@ -1899,20 +1899,7 @@
       "0x35679e3b8520aac22ada385f0014ab503dad54bed02b2220969724a40ad260d7",
       "0x2fdd780660c9981ad8adaa88b078f1a977f5cafff82cdb1933c8569caa7f3680"
     ],
-    "pending": [
-      {
-        "usd": 8795.124,
-        "tokenAmount": 557647417226.202,
-        "txHash": "0xe91f3b67d038a7e479e5e98ebb6c31b10335ac3e9c51d328f86535ee024ef7f1",
-        "timestamp": "2026-12-01T18:52:47Z"
-      },
-      {
-        "usd": 4907.06171583472,
-        "tokenAmount": 308491299563.794,
-        "txHash": "0x2470910f0b52fed997a2344f8d1bab4363ab71b9b9ea2aabb180eba8fddae042",
-        "timestamp": "2026-12-01T18:53:35Z"
-      }
-    ]
+    "pending": []
   },
   "WIF": {
     "initialized": true,
