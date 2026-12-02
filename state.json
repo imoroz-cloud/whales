@@ -2705,20 +2705,7 @@
       "0x8f01feb17c251bda35adb68b1cb23918b231fea04f986898c28ad84b8248ecf6",
       "0x5692bd871079f83b2131a1b43e2453d51c0cf63c6a355022ce7465de284516b1"
     ],
-    "pending": [
-      {
-        "usd": 4669.75992174464,
-        "tokenAmount": 1477271.98087371,
-        "txHash": "0x8f01feb17c251bda35adb68b1cb23918b231fea04f986898c28ad84b8248ecf6",
-        "timestamp": "2026-12-01T23:12:59Z"
-      },
-      {
-        "usd": 4160.4180773566,
-        "tokenAmount": 1292744.92068228,
-        "txHash": "0x5692bd871079f83b2131a1b43e2453d51c0cf63c6a355022ce7465de284516b1",
-        "timestamp": "2026-12-01T23:13:59Z"
-      }
-    ]
+    "pending": []
   },
   "LUMIA": {
     "initialized": true,
