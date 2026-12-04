@@ -1269,9 +1269,17 @@
       "0xc6af720eaeafb9367dd835765d363d6363e467be7b99098fe4d27c7dce914e9f",
       "0xd06e50ec3e741431de7a9e4c693165038105cce95affb64c9156e6a23f842aa7",
       "0x48e711894da9401fcb5dc27e49d52447e8a97ae898d5fc2c241c0fef1f3f8aa0",
-      "0xed2e9772fed260dd860d6f3563ede8688d79b238189a069243145e7d05eecbc0"
+      "0xed2e9772fed260dd860d6f3563ede8688d79b238189a069243145e7d05eecbc0",
+      "0x1bc9889a17c2c5a4e24df272d92c4fc12efdc4385ad4b83d9f201decbb7eae1d"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 7561.30101486437,
+        "tokenAmount": 32786519995326.2,
+        "txHash": "0x1bc9889a17c2c5a4e24df272d92c4fc12efdc4385ad4b83d9f201decbb7eae1d",
+        "timestamp": "2026-12-04T12:13:34Z"
+      }
+    ]
   },
   "ZBCN": {
     "initialized": true,
