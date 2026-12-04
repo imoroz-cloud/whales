@@ -867,7 +867,6 @@
   "APU": {
     "initialized": true,
     "seenHashes": [
-      "0x1171d5564237ff82a3e28e5344c3ef78799a28f488b71512c476657a64093d90",
       "0xacc53eeb9cba2879ca8f5bf8d77d58a1b002d6604c3af9c5aebf090cbebe7932",
       "0x4aa4b44c5003cb84668e20eaac96bb7ac3bea503a92199b604f2556f6e79a0ce",
       "0xa077f9694d6ba224b2db113c2ec75ff97377b117646cac56b8c6802ebe3c2eca",
@@ -1166,7 +1165,8 @@
       "0x037369c3cb64ca33c690aa33896c6fa01b48ceeba9b233aadcfe5b5d640408f2",
       "0x1a85a734c7a526e98c5c785764f211f53164b21b8626bd2cc809acf2aefe53ee",
       "0x6f8f98d5e32b286074069cdca2b2cb92aedac0eb7baa416e9081022996330a95",
-      "0x65eeafcb96598d55f9fa6835dc2d6df2f252eafbaeb4c858f0aa79b6de0e6203"
+      "0x65eeafcb96598d55f9fa6835dc2d6df2f252eafbaeb4c858f0aa79b6de0e6203",
+      "0x3b1548ec01768a118bab1f5d05099dfcb0e8dfaeee7fee4edfa8ae856d7341dc"
     ],
     "pending": []
   },
