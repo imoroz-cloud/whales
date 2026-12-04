@@ -1576,7 +1576,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x5a8de6769cdacdf1c9d018bd74bece78984db4e20034f640959e946c2c301579",
       "0xa2bdcfe42eaca0772bf50f2156f59cfca7cf4b22076897f58201eca33cfa6566",
       "0xac5d335e70e589feea1014cf42deecbc4114d3181a100ca401c44b42fa450b8a",
       "0x2f067a2cb0bb20f78609e4e8ed17df62e03130faf04529e3355531550ee1e004",
@@ -1875,7 +1874,8 @@
       "0x3cfe72f2e1eff1060aa89d5020bc934504d576a77a7f51322502e63f3dd8b53e",
       "0xe116b456a81127a1f236783b04be96e4d17d5e75ac48975c91f6304bed1c1cd7",
       "0xb3610619a04870b5afb8cc69869bcc481042b9e3979677073144bfb5f5cbbf1e",
-      "0xbd01781e33ae4f20d717d7bbb6c57233c5bf237aeb133c3002692dfc5bf3346a"
+      "0xbd01781e33ae4f20d717d7bbb6c57233c5bf237aeb133c3002692dfc5bf3346a",
+      "0x0e32166210ee38f94378c71b38b38451a7b747d5f13871df43f8c8f5847278e3"
     ],
     "pending": [
       {
@@ -2099,28 +2099,10 @@
       "0xfa85d37edfc65f3c5feebb40c6838023fe29b29c0014fcda8dad5cdeb1a5aaa9",
       "0xdd53571abfb7d2004e91a89591409cc413de7ec6f4ee7b58e6973e03f4d75e57",
       "0xe72882261ff0c2d3cc041ed6b6a97301442ddd05ab9b9736a9bf4b6e0e552ec9",
-      "0x3e7b0b8c7208c28bf587a423af1cd175f8dbd662e0e9662e00a893e023348f31"
+      "0x3e7b0b8c7208c28bf587a423af1cd175f8dbd662e0e9662e00a893e023348f31",
+      "0x32440349dcc17f2a944f635170f54a92090c211a3daf250c6700e847ce35755b"
     ],
-    "pending": [
-      {
-        "usd": 11602.8969814977,
-        "tokenAmount": 173786427195.999,
-        "txHash": "0x31fc6227758dff58a5f40dd8031e207ead30a3afa0f788647a172bfbeaac0db0",
-        "timestamp": "2026-12-04T22:48:35Z"
-      },
-      {
-        "usd": 12048.4693670329,
-        "tokenAmount": 185481929634.41,
-        "txHash": "0xdd53571abfb7d2004e91a89591409cc413de7ec6f4ee7b58e6973e03f4d75e57",
-        "timestamp": "2026-12-04T22:50:23Z"
-      },
-      {
-        "usd": 14141.9424671645,
-        "tokenAmount": 225340668252.792,
-        "txHash": "0x3e7b0b8c7208c28bf587a423af1cd175f8dbd662e0e9662e00a893e023348f31",
-        "timestamp": "2026-12-04T23:10:35Z"
-      }
-    ]
+    "pending": []
   },
   "ADI": {
     "initialized": true,
