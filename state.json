@@ -574,7 +574,6 @@
   "PENGU": {
     "initialized": true,
     "seenHashes": [
-      "65iWZ45F53y3LAHErCLjVdT7E7k6LBANFX4K69D5AHBdeKgdkA9WM1MqRQswUszKM8ujyY91ju7aq7aEynfxUfca",
       "5tAXS1fm6Y6T2DfZjDXWptQeciLQrSpoRswJs5TSJGi49L4w9nAxHeBaqcFsNS65tQjAd1tvUJZ5Xy44jA4emHx3",
       "5UAceiyUeSWXDrcadPBr9voUsNDpKpGEuxrWvM3taSZc3AkC4RfSuNp7Pos945gEDEU4L1kZck2GZjQARK7oi7Ce",
       "LPKLh8ihxJ4N2VWoTt5p2Pw1iYFYKFjPxsp4BSP2dfWNRo2jKv2rjPr3h7U9ViY2cnad8eBF3xFLXgwryy3KAQa",
@@ -873,7 +872,8 @@
       "5uWeLchhWcDp4LTLnj3R4bgyYvZNUyHztvy4k7wVDqMw4zHiznmy89udpC2YtfxVpZYPsdAJpPYWKkvrZMWVmDoj",
       "2bLHPdURS2Cmzdi7KHRGmwF35teie9kRvgFLkF6eVpn5yGV6rKnYvCXn3tMtBugBF4QKfhZjkj54xXkZbDwTUnhD",
       "57TW5wAcZtS2rJChjdGGjytBDuqW53oqyowVn4DaFh9oTDF9Hiue4tNWUCz2vFjMEN5e6VaXh71f6vZj71JjcgHm",
-      "fkS2ymtwnC9jctrZXYkAmTY2KArQMRL1KZ4fbwiPuKfE36wz5bu5czRD7p2xibbGwCrhjtMmiuHYZGjVvn3aQhP"
+      "fkS2ymtwnC9jctrZXYkAmTY2KArQMRL1KZ4fbwiPuKfE36wz5bu5czRD7p2xibbGwCrhjtMmiuHYZGjVvn3aQhP",
+      "5SdFufX4z7PMxZaUt8FqY2JL4PQbNt5kHR1HsanchScJt2tQBoM3dNdJbnzKkJAiDKuejPGdcVaPhmeme235k9ua"
     ],
     "pending": [
       {
@@ -881,6 +881,12 @@
         "tokenAmount": 1450476.470667,
         "txHash": "fkS2ymtwnC9jctrZXYkAmTY2KArQMRL1KZ4fbwiPuKfE36wz5bu5czRD7p2xibbGwCrhjtMmiuHYZGjVvn3aQhP",
         "timestamp": "2026-12-05T17:46:52Z"
+      },
+      {
+        "usd": 6365.669158929553,
+        "tokenAmount": 1871185.807968,
+        "txHash": "5SdFufX4z7PMxZaUt8FqY2JL4PQbNt5kHR1HsanchScJt2tQBoM3dNdJbnzKkJAiDKuejPGdcVaPhmeme235k9ua",
+        "timestamp": "2026-12-05T18:01:06Z"
       }
     ]
   },
@@ -1565,7 +1571,8 @@
       "0xf7b616a5060c014e054c468d97b87b8e78871ddaad8cc3f24e3bd3e089f150af",
       "0x53ec275ebbcf0fa7f27f7aa103193cfcdca076b1733a02d2f46f7718a97f71bf",
       "0xaefa1c0f3b5cb34a326bad9afa6f4a0ca1812060aca2e7106cae00c422902f46",
-      "0x42d1363038287be625c30113f6f731d3e8de0ed179673703f5dcfe1b58aa2f21"
+      "0x42d1363038287be625c30113f6f731d3e8de0ed179673703f5dcfe1b58aa2f21",
+      "0xe6ff94943e721dce3c23a311a3f44c61a57337ba00139418f70dd5682041ad18"
     ],
     "pending": []
   },
