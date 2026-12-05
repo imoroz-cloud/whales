@@ -1,8 +1,8 @@
 {
   "watcherguru": {
     "initialized": true,
-    "lastSeenId": "2129004266320736319",
-    "avgEngagement": 3219.2696125723783,
+    "lastSeenId": "2129019929277919245",
+    "avgEngagement": 3566.8887288006645,
     "lastAlertUnix": 1793196445
   },
   "wublockchain": {
@@ -13,14 +13,14 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2129018010862071945",
-    "avgEngagement": 115.43811964548935,
+    "lastSeenId": "2129033110826213542",
+    "avgEngagement": 84.70668375184255,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
     "initialized": true,
-    "lastSeenId": "2128981182021042246",
-    "avgEngagement": 17.455485145602974,
+    "lastSeenId": "2129029180423590011",
+    "avgEngagement": 17.61883960192208,
     "lastAlertUnix": 1793196454
   },
   "coinmarketcap": {
@@ -43,8 +43,8 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2129016383799226425",
-    "avgEngagement": 99.33541102318154,
+    "lastSeenId": "2129029238527263085",
+    "avgEngagement": 89.08831559801845,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796432886
+    "lastCheckUnix": 1796436482
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -216,8 +216,8 @@
   },
   "cryptowendyo": {
     "initialized": true,
-    "lastSeenId": "2129002814504353955",
-    "avgEngagement": 73.39029685034686,
+    "lastSeenId": "2129033012981719363",
+    "avgEngagement": 53.173207795242796,
     "lastAlertUnix": 1793200062
   },
   "cryptotea": {
@@ -228,8 +228,8 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2129015517939958043",
-    "avgEngagement": 807.7037425913778,
+    "lastSeenId": "2129022573946249578",
+    "avgEngagement": 699.4926198139644,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
@@ -475,8 +475,8 @@
   },
   "mogcoin": {
     "initialized": true,
-    "lastSeenId": "2128896654426386881",
-    "avgEngagement": 63.559534608622904,
+    "lastSeenId": "2129026001682288667",
+    "avgEngagement": 67.29167422603604,
     "lastAlertUnix": 1793034464
   },
   "zano_project": {
