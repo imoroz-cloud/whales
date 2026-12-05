@@ -1551,9 +1551,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x7769bd3df9936c697f6b58d3f903ee20690d27ebf0705183c0999c172646fde1",
-      "0x8edc8d0e8ccea50f6c63736a133afd8da79b811aa077656145a8ea1ce273b923",
-      "0x24028008a4b5e517d48ead6528c52097e0b5ff7652fecc346f0bea95ad68fceb",
       "0xe4dc1e6a0f6aae34447208621dddc2fa83bdcc62176591509552fb2dfd5c38a9",
       "0xd1f57eba6ede6978096186565f004514ee9f5a83f3386399a47e18a74bf1d538",
       "0xce5a5e298d4274def9dca98af600cba3dba7c308eecd2e0e9c5de3ff8473cfd9",
@@ -1850,34 +1847,12 @@
       "0x97f2b1eef9e02f18b72e1c5a770f9c8492c3cbb45f560fde97aa674f13c65bb8",
       "0xe484a2bb80dcc0545324531c385da80ecc71eaaf7b080d6a84a4b7184fd827d8",
       "0x1a331b9ab63205745843fd74663062db21f792cf4726f1d785d529148c284583",
-      "0xd447dcf0cd88713ceb803b327e47f836cac682f2d8b70340d1a59503c47ebf7c"
+      "0xd447dcf0cd88713ceb803b327e47f836cac682f2d8b70340d1a59503c47ebf7c",
+      "0xd6deb87f0ccfe83369bdc7fe40f2ffd58c840c8cc2fe8cdb3e9ab3c835acca70",
+      "0x028bef1175d76aa763c53850f59ff1493a643b3da4b2b34a4853be52ea65e819",
+      "0xea40f94fedd5fd6cead8fb31094135be5e2bc033059272eb492355d196d71c7a"
     ],
-    "pending": [
-      {
-        "usd": 7455.52576470446,
-        "tokenAmount": 2716253246.57148,
-        "txHash": "0x97f2b1eef9e02f18b72e1c5a770f9c8492c3cbb45f560fde97aa674f13c65bb8",
-        "timestamp": "2026-12-05T10:35:59Z"
-      },
-      {
-        "usd": 10017.9541959881,
-        "tokenAmount": 3573585664.46575,
-        "txHash": "0xe484a2bb80dcc0545324531c385da80ecc71eaaf7b080d6a84a4b7184fd827d8",
-        "timestamp": "2026-12-05T10:38:35Z"
-      },
-      {
-        "usd": 6464.16038105582,
-        "tokenAmount": 2298819396.2265,
-        "txHash": "0x1a331b9ab63205745843fd74663062db21f792cf4726f1d785d529148c284583",
-        "timestamp": "2026-12-05T10:38:47Z"
-      },
-      {
-        "usd": 6029.548509207,
-        "tokenAmount": 2131486150.80217,
-        "txHash": "0xd447dcf0cd88713ceb803b327e47f836cac682f2d8b70340d1a59503c47ebf7c",
-        "timestamp": "2026-12-05T10:41:23Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
