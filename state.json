@@ -546,14 +546,7 @@
       "0x3bc05e422884f367fbd5064d110a32cd8290e41cc7c736dc3efaaba19b6f4edc",
       "0xa491f222e35df18e0111d088eab75395be3a0546b14eec084e35e0996c28aeaa"
     ],
-    "pending": [
-      {
-        "usd": 5037.6791417215,
-        "tokenAmount": 1720353352.06341,
-        "txHash": "0xa491f222e35df18e0111d088eab75395be3a0546b14eec084e35e0996c28aeaa",
-        "timestamp": "2026-12-04T23:27:11Z"
-      }
-    ]
+    "pending": []
   },
   "BONK": {
     "initialized": true,
