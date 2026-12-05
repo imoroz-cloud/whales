@@ -580,7 +580,6 @@
   "PENGU": {
     "initialized": true,
     "seenHashes": [
-      "2qz18NfKEzMWVpYJmMm2nmX7QnZk7kYQTG3pivUR3jEk26u5HSzh8u1gYYWmL9YtB8DGKN2T8S2NBzLyUdimUmbK",
       "2g9TTAXhGj7mwP2aGzc6AW3dwTchycnU52X26V9y95SisKrj1EKvStH7ZywD1QWUmevpVvVgxRdaC2JNLvj5VF7H",
       "3FsMxU4SBwtnteBkFz5Hoz2wDXp1Z6Rtg6Zpa1N6NgjJXn2Mw2Hbvs73dqjf6TXMwbN77cSDjW5wH7DWpwdprN5M",
       "3azVVf67iEvEhnf8fjKVA6ZTKqTEu88S3shTttyQVY7fhmFD8orUH9FgvvL1nXQVEubig2dxXXQs3m3Gjp1oFe5T",
@@ -879,9 +878,17 @@
       "2DsjFiiCmULfBUpfe899m8xmw1MekbCXL5uSKye7kRWUHrpAbgPnR1qMHnxHuQPJZGAjDaeQj7mA86QZ28cynkFk",
       "4Z2kFFowmULdhqTh1VYfqFq2XQpTyyerZ3UfttbZ1b4fhLJX3gMLyskiyRFTF9jy4uQgUBQ2EUd8feNnPbuy7vrG",
       "4ytdNSzpvaPcB5vtfWGdhrCsijESavYnfwR4sHTTHzVikmzFdxuWgXdzGPPBGJKqYq8kb9kM6HkqkSpGKSGw3ABu",
-      "3a2DUvRxM41XyEarZM8pQm16mZjDaE8JGFbK8YxY7CZ74vZjZQQNu92QUSnhxqUhzHARBa5add8GjYMt7o2g5WfZ"
+      "3a2DUvRxM41XyEarZM8pQm16mZjDaE8JGFbK8YxY7CZ74vZjZQQNu92QUSnhxqUhzHARBa5add8GjYMt7o2g5WfZ",
+      "5kwL8knkhdcy4T677u8MJM9exabzNtTtPwyAA51RYEhha5RAmVroex5LAgTnYbdPQW85b3um84Aqhq3iPRcHxxHs"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 6298.557530531479,
+        "tokenAmount": 1873574.031449,
+        "txHash": "5kwL8knkhdcy4T677u8MJM9exabzNtTtPwyAA51RYEhha5RAmVroex5LAgTnYbdPQW85b3um84Aqhq3iPRcHxxHs",
+        "timestamp": "2026-12-05T00:22:40Z"
+      }
+    ]
   },
   "APU": {
     "initialized": true,
@@ -1569,9 +1576,17 @@
       "0x35c3b02f0c4401c7ffe358877072f8149aa249c5433e74d8889245addeb20a3a",
       "0xf7b616a5060c014e054c468d97b87b8e78871ddaad8cc3f24e3bd3e089f150af",
       "0x53ec275ebbcf0fa7f27f7aa103193cfcdca076b1733a02d2f46f7718a97f71bf",
-      "0xaefa1c0f3b5cb34a326bad9afa6f4a0ca1812060aca2e7106cae00c422902f46"
+      "0xaefa1c0f3b5cb34a326bad9afa6f4a0ca1812060aca2e7106cae00c422902f46",
+      "0x42d1363038287be625c30113f6f731d3e8de0ed179673703f5dcfe1b58aa2f21"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 5360.80743988777,
+        "tokenAmount": 2078900.62137187,
+        "txHash": "0x42d1363038287be625c30113f6f731d3e8de0ed179673703f5dcfe1b58aa2f21",
+        "timestamp": "2026-12-04T23:54:07Z"
+      }
+    ]
   },
   "PEPE": {
     "initialized": true,
