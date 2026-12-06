@@ -1553,10 +1553,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x1ab7cc45172facade21b50d710519a28cbbb67589f19bc92d4270cd6bdb73535",
-      "0x116058de04e31d385e61ae6cce3090a9a9a2b2c66348565deca7e48644af14fc",
-      "0xed6d40805dd36d11bdc2d4fca1f5a4c008024a06f28dace346da17fda17621a3",
-      "0x10b6895e3b590a809efa228f8f3a4fef52fdaf16e16c262956d24fe6d97b9aca",
       "0xd20c43e77a04393ce4990f78679f91d39d482057dff34519c031baa206d1de27",
       "0x59b0e915ea30fb2c4d00cfb025cbe006394b8dd5ddf6c48e0e49cdd8d98921e7",
       "0xb4f37b4d8be6f9347667e07bee90d809e2a44df4d74802042f816cddd84aa371",
@@ -1852,28 +1848,13 @@
       "0xcbbfcc2df1cf31b6eec8955b7c15d9bfb374dc8057e871bc2400db5df413a54b",
       "0x45f20cd72f45c3862924c963b06b45bf00f57b2c2d39a3db2cc3a5fe167d6a06",
       "0x44fce88d6f4347800c016fb357b03858cfd84b9db5b591c829e79b8a9d25cb5d",
-      "0x3e5c69ce31186121ee0e62f78cc5a6dd64e61b16c95397298efb2afb0e491a3d"
+      "0x3e5c69ce31186121ee0e62f78cc5a6dd64e61b16c95397298efb2afb0e491a3d",
+      "0x94af7c0957f97145dd44b09fd1e8a7ccf4d9860e6f8959ca03960333ae224851",
+      "0x7866e7021a1fc1bc5ffff7eac3593b30704d4679501032950a191d48f274e33b",
+      "0x46f2d38be5a94f54299de0628250f5590cc5204484c1480b20c07e935da1a3b5",
+      "0xb719b206a75f5a8b411283d63b7b494013e7f77be68ccb7876ea77328dbfa7ff"
     ],
-    "pending": [
-      {
-        "usd": 7138.02576864124,
-        "tokenAmount": 2070094560.26236,
-        "txHash": "0x45f20cd72f45c3862924c963b06b45bf00f57b2c2d39a3db2cc3a5fe167d6a06",
-        "timestamp": "2026-12-06T12:49:59Z"
-      },
-      {
-        "usd": 10007.4599443835,
-        "tokenAmount": 2900825270.7048,
-        "txHash": "0x44fce88d6f4347800c016fb357b03858cfd84b9db5b591c829e79b8a9d25cb5d",
-        "timestamp": "2026-12-06T12:50:11Z"
-      },
-      {
-        "usd": 6858.39694163175,
-        "tokenAmount": 1979377174.71621,
-        "txHash": "0x3e5c69ce31186121ee0e62f78cc5a6dd64e61b16c95397298efb2afb0e491a3d",
-        "timestamp": "2026-12-06T12:51:59Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
