@@ -13,14 +13,14 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2129690083796074627",
-    "avgEngagement": 224.3245652817139,
+    "lastSeenId": "2129705174163714408",
+    "avgEngagement": 263.5271956971997,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
     "initialized": true,
-    "lastSeenId": "2129696011459391712",
-    "avgEngagement": 27.955441051559998,
+    "lastSeenId": "2129707704298193065",
+    "avgEngagement": 27.968808736092,
     "lastAlertUnix": 1793196454
   },
   "coinmarketcap": {
@@ -31,8 +31,8 @@
   },
   "coingecko": {
     "initialized": true,
-    "lastSeenId": "2129657063919726622",
-    "avgEngagement": 162.19815733047184,
+    "lastSeenId": "2129702432535953720",
+    "avgEngagement": 273.43871013133025,
     "lastAlertUnix": 1793214442
   },
   "bitcoinmagazine": {
@@ -43,8 +43,8 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2129696536086937904",
-    "avgEngagement": 61.526613911033124,
+    "lastSeenId": "2129710154039890048",
+    "avgEngagement": 69.57354000003905,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
@@ -91,8 +91,8 @@
   },
   "saylor": {
     "initialized": true,
-    "lastSeenId": "2129651315781316977",
-    "avgEngagement": 5595.078730871249,
+    "lastSeenId": "2129704073649631249",
+    "avgEngagement": 5187.055111609874,
     "lastAlertUnix": 1793106458
   },
   "willywoo": {
@@ -125,8 +125,8 @@
   },
   "crediblecrypto": {
     "initialized": true,
-    "lastSeenId": "2129693492603752533",
-    "avgEngagement": 138.56822247537008,
+    "lastSeenId": "2129701395691622627",
+    "avgEngagement": 135.09775573275905,
     "lastAlertUnix": 1793160471
   },
   "altcoindaily": {
@@ -143,8 +143,8 @@
   },
   "inversebrah": {
     "initialized": true,
-    "lastSeenId": "2129696718371618978",
-    "avgEngagement": 24.84618857265525,
+    "lastSeenId": "2129704868508221615",
+    "avgEngagement": 23.092332000858672,
     "lastAlertUnix": 1793153250
   },
   "thecryptodog": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796594866
+    "lastCheckUnix": 1796598483
   },
   "bitcoinarchive": {
     "initialized": true,
