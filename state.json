@@ -1553,9 +1553,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x028bef1175d76aa763c53850f59ff1493a643b3da4b2b34a4853be52ea65e819",
-      "0xea40f94fedd5fd6cead8fb31094135be5e2bc033059272eb492355d196d71c7a",
-      "0xfbe1ae44141147d48ad27d93a5a20cf07518db7dc830ac77870be9ccdbb2a5ca",
       "0x00fd73295e0ee38afa22565c3fca1c461b0ebafb8461bec35973bd9d52f2fb81",
       "0x5013426af4a5e60b94ddcc5142b855deb34a5b3856d01076be09b96b72ec757a",
       "0xdf9bcb71c95d166a63d8ee193f8a95af8cab4eec57cac220ceb41d87b25d6727",
@@ -1852,7 +1849,10 @@
       "0x413dc4cf2c935c45cbdee2365954b40420075776667c2725b58c6c7722bd0282",
       "0x63f97b39f0b8dca5e20eee182dc06368b2c05dda9759be60fcb33f15b3019c56",
       "0x64914b6d8093d97df6ebb4da8faf8311b0411adc1aceae200b68f13fb3ff5778",
-      "0x2bd90cc93235b3f35cbfe1f77886bfa480dc8a1213ee0a1ab0b452115ff3a061"
+      "0x2bd90cc93235b3f35cbfe1f77886bfa480dc8a1213ee0a1ab0b452115ff3a061",
+      "0xf51af0c8efa600f158df0393bcbcb786f4ad6c9bb5a4bd7edd6e0b5f2deea6af",
+      "0x5be7d7e52dbb317cd74aa84285b49516613675cd9575da1bd5a407bbdff48310",
+      "0xac2f608d0eefa7aa687cf2e7e4808fe405fea092718694fc7def8b2597ae8045"
     ],
     "pending": [
       {
@@ -1860,6 +1860,24 @@
         "tokenAmount": 2365270035.34291,
         "txHash": "0x2bd90cc93235b3f35cbfe1f77886bfa480dc8a1213ee0a1ab0b452115ff3a061",
         "timestamp": "2026-12-06T22:34:47Z"
+      },
+      {
+        "usd": 6245.07213489272,
+        "tokenAmount": 1775760752.06751,
+        "txHash": "0xf51af0c8efa600f158df0393bcbcb786f4ad6c9bb5a4bd7edd6e0b5f2deea6af",
+        "timestamp": "2026-12-07T00:00:11Z"
+      },
+      {
+        "usd": 7104.06150497372,
+        "tokenAmount": 2017656109.82429,
+        "txHash": "0x5be7d7e52dbb317cd74aa84285b49516613675cd9575da1bd5a407bbdff48310",
+        "timestamp": "2026-12-07T00:01:23Z"
+      },
+      {
+        "usd": 8222.51899647262,
+        "tokenAmount": 2332036070.77106,
+        "txHash": "0xac2f608d0eefa7aa687cf2e7e4808fe405fea092718694fc7def8b2597ae8045",
+        "timestamp": "2026-12-07T00:02:11Z"
       }
     ]
   },
