@@ -1175,14 +1175,7 @@
       "0x3b1548ec01768a118bab1f5d05099dfcb0e8dfaeee7fee4edfa8ae856d7341dc",
       "0x63abdf5b64f5e1688c680d015e315f350d7924a12b70e75512a5c074596c757b"
     ],
-    "pending": [
-      {
-        "usd": 5015.64564954378,
-        "tokenAmount": 588893780.00507,
-        "txHash": "0x63abdf5b64f5e1688c680d015e315f350d7924a12b70e75512a5c074596c757b",
-        "timestamp": "2026-12-07T15:43:11Z"
-      }
-    ]
+    "pending": []
   },
   "BABYDOGE": {
     "initialized": true,
