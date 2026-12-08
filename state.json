@@ -862,14 +862,7 @@
       "5jwAk4Wd3vmfjWyxLKhzfYPrSiKV9MiGq722BZqGNXHwhAJNZvGFFwi1PRM1MqcFHYNFJ9yV5jA2Tpqw3BVvNjLt",
       "5cfHWwq8iQkMqod1Kh6ZrRJguBBSKqa6BEAY7fHJhUBi44vcSwDd5wtZJpGKPgd83nK3Vo8s6y6VMyRBUGeYo83H"
     ],
-    "pending": [
-      {
-        "usd": 12137.833455040138,
-        "tokenAmount": 3645777.712259,
-        "txHash": "5cfHWwq8iQkMqod1Kh6ZrRJguBBSKqa6BEAY7fHJhUBi44vcSwDd5wtZJpGKPgd83nK3Vo8s6y6VMyRBUGeYo83H",
-        "timestamp": "2026-12-08T15:17:02Z"
-      }
-    ]
+    "pending": []
   },
   "APU": {
     "initialized": true,
