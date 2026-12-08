@@ -7,20 +7,20 @@
   },
   "wublockchain": {
     "initialized": true,
-    "lastSeenId": "2130184260124627190",
-    "avgEngagement": 39.10812185352398,
+    "lastSeenId": "2130209834066944411",
+    "avgEngagement": 35.47568529746679,
     "lastAlertUnix": 1793099244
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2130195806162489564",
-    "avgEngagement": 85.122166955046,
+    "lastSeenId": "2130203293859127469",
+    "avgEngagement": 123.48551686853219,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
     "initialized": true,
-    "lastSeenId": "2130195663908704527",
-    "avgEngagement": 16.1646280819497,
+    "lastSeenId": "2130197542646468843",
+    "avgEngagement": 21.515239657364788,
     "lastAlertUnix": 1793196454
   },
   "coinmarketcap": {
@@ -43,8 +43,8 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2130158894487928873",
-    "avgEngagement": 57.47811691785412,
+    "lastSeenId": "2130198140942791100",
+    "avgEngagement": 102.93468184249788,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
@@ -143,8 +143,8 @@
   },
   "inversebrah": {
     "initialized": true,
-    "lastSeenId": "2130166047437394191",
-    "avgEngagement": 21.534679127321873,
+    "lastSeenId": "2130212612629799314",
+    "avgEngagement": 13.689463520928985,
     "lastAlertUnix": 1793153250
   },
   "thecryptodog": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796713663
+    "lastCheckUnix": 1796717278
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -204,14 +204,14 @@
   },
   "babydoge": {
     "initialized": true,
-    "lastSeenId": "2129843439797760018",
-    "avgEngagement": 81.94858955410521,
+    "lastSeenId": "2130212387126960544",
+    "avgEngagement": 63.06401268787365,
     "lastAlertUnix": 1792490849
   },
   "ashcrypto": {
     "initialized": true,
-    "lastSeenId": "2130169480487878734",
-    "avgEngagement": 652.7240066799055,
+    "lastSeenId": "2130210343108694498",
+    "avgEngagement": 581.8847632731536,
     "lastAlertUnix": 1793189249
   },
   "cryptowendyo": {
@@ -228,8 +228,8 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2130191583635271868",
-    "avgEngagement": 241.53841703546718,
+    "lastSeenId": "2130210783103779300",
+    "avgEngagement": 175.5938243473789,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
@@ -517,8 +517,8 @@
   },
   "gordongekko": {
     "initialized": true,
-    "lastSeenId": "2130175323887341670",
-    "avgEngagement": 86.00490151567345,
+    "lastSeenId": "2130206822560641390",
+    "avgEngagement": 97.10343106097142,
     "lastAlertUnix": 1793185684
   }
 }
