@@ -176,12 +176,12 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796764081
+    "lastCheckUnix": 1796767672
   },
   "bitcoinarchive": {
     "initialized": true,
-    "lastSeenId": "2130387613970579931",
-    "avgEngagement": 72.02164454441203,
+    "lastSeenId": "2130416726768513045",
+    "avgEngagement": 80.41515118108842,
     "lastAlertUnix": 1793146049
   },
   "zelcore_io": {
@@ -192,8 +192,8 @@
   },
   "coindesk": {
     "initialized": true,
-    "lastSeenId": "2130381900711670181",
-    "avgEngagement": 86.85215949280874,
+    "lastSeenId": "2130421914048827585",
+    "avgEngagement": 55.33755815147627,
     "lastAlertUnix": 1793192882
   },
   "litecoin": {
@@ -210,20 +210,20 @@
   },
   "ashcrypto": {
     "initialized": true,
-    "lastSeenId": "2130381934647717895",
-    "avgEngagement": 652.264133386472,
+    "lastSeenId": "2130414555134075227",
+    "avgEngagement": 592.1848933705304,
     "lastAlertUnix": 1793189249
   },
   "cryptowendyo": {
     "initialized": true,
-    "lastSeenId": "2130392236554874999",
-    "avgEngagement": 63.84351196002976,
+    "lastSeenId": "2130422337938059516",
+    "avgEngagement": 52.19045837202083,
     "lastAlertUnix": 1793200062
   },
   "cryptotea": {
     "initialized": true,
-    "lastSeenId": "2130386276537008156",
-    "avgEngagement": 48.16875063027254,
+    "lastSeenId": "2130412457361564147",
+    "avgEngagement": 43.61812544119078,
     "lastAlertUnix": 1793059658
   },
   "cryptorover": {
@@ -337,8 +337,8 @@
   },
   "moonpay": {
     "initialized": true,
-    "lastSeenId": "2130367708529103072",
-    "avgEngagement": 341.5846374366214,
+    "lastSeenId": "2130415948578664563",
+    "avgEngagement": 329.40924620563493,
     "lastAlertUnix": 1793131670
   },
   "houdiniswap": {
@@ -437,8 +437,8 @@
   },
   "pudgypenguins": {
     "initialized": true,
-    "lastSeenId": "2130333513329029252",
-    "avgEngagement": 138.6094596495889,
+    "lastSeenId": "2130409120151089312",
+    "avgEngagement": 153.72662175471223,
     "lastAlertUnix": 1790881688
   },
   "ponkehq": {
