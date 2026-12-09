@@ -7,14 +7,14 @@
   },
   "wublockchain": {
     "initialized": true,
-    "lastSeenId": "2130527401612644794",
-    "avgEngagement": 27.00642888718475,
+    "lastSeenId": "2130544525068353806",
+    "avgEngagement": 21.304500221029322,
     "lastAlertUnix": 1793099244
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2130528008964284747",
-    "avgEngagement": 66.3971403080041,
+    "lastSeenId": "2130543166562435072",
+    "avgEngagement": 59.8542191256454,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
@@ -31,8 +31,8 @@
   },
   "coingecko": {
     "initialized": true,
-    "lastSeenId": "2130497417472536918",
-    "avgEngagement": 99.1971988252324,
+    "lastSeenId": "2130544774356611170",
+    "avgEngagement": 69.43803917766267,
     "lastAlertUnix": 1793214442
   },
   "bitcoinmagazine": {
@@ -43,14 +43,14 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2130522626011418654",
-    "avgEngagement": 75.9068311469857,
+    "lastSeenId": "2130543783452299452",
+    "avgEngagement": 67.68683015839125,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
     "initialized": true,
-    "lastSeenId": "2130507848295891445",
-    "avgEngagement": 118.03439625430825,
+    "lastSeenId": "2130542224945610885",
+    "avgEngagement": 95.66685416461102,
     "lastAlertUnix": 1793185645
   },
   "hupzy_agent": {
@@ -61,8 +61,8 @@
   },
   "arkham": {
     "initialized": true,
-    "lastSeenId": "2129185855314985248",
-    "avgEngagement": 730.2068355115056,
+    "lastSeenId": "2130540627607855288",
+    "avgEngagement": 530.9447848580538,
     "lastAlertUnix": 1793106446
   },
   "defillama": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796792865
+    "lastCheckUnix": 1796796462
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -222,14 +222,14 @@
   },
   "cryptotea": {
     "initialized": true,
-    "lastSeenId": "2130528894059000021",
-    "avgEngagement": 33.62701702632843,
+    "lastSeenId": "2130534309840982409",
+    "avgEngagement": 39.438911918429895,
     "lastAlertUnix": 1793059658
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2130529321341391040",
-    "avgEngagement": 113.3240132096761,
+    "lastSeenId": "2130542969270796625",
+    "avgEngagement": 100.02680924677327,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
