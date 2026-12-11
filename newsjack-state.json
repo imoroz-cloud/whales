@@ -1,26 +1,26 @@
 {
   "watcherguru": {
     "initialized": true,
-    "lastSeenId": "2131210554320601470",
-    "avgEngagement": 2344.479344601884,
+    "lastSeenId": "2131262478671818983",
+    "avgEngagement": 2020.3355412213186,
     "lastAlertUnix": 1793196445
   },
   "wublockchain": {
     "initialized": true,
-    "lastSeenId": "2131237540296282210",
-    "avgEngagement": 20.672010822913936,
+    "lastSeenId": "2131266265625059545",
+    "avgEngagement": 23.59928530322783,
     "lastAlertUnix": 1793099244
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2131252834347692192",
-    "avgEngagement": 70.53690083135943,
+    "lastSeenId": "2131267938472628587",
+    "avgEngagement": 57.35615698515628,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
     "initialized": true,
-    "lastSeenId": "2131253961663660073",
-    "avgEngagement": 14.456686156598861,
+    "lastSeenId": "2131267340637819386",
+    "avgEngagement": 11.619680309619202,
     "lastAlertUnix": 1793196454
   },
   "coinmarketcap": {
@@ -43,14 +43,14 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2131149944354386090",
-    "avgEngagement": 28.118358314821606,
+    "lastSeenId": "2131260884571857074",
+    "avgEngagement": 45.18285082037512,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
     "initialized": true,
-    "lastSeenId": "2131216118782230967",
-    "avgEngagement": 120.41598482579369,
+    "lastSeenId": "2131262426888945673",
+    "avgEngagement": 106.49118937805558,
     "lastAlertUnix": 1793185645
   },
   "hupzy_agent": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796965664
+    "lastCheckUnix": 1796969259
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -216,8 +216,8 @@
   },
   "cryptowendyo": {
     "initialized": true,
-    "lastSeenId": "2131250637761593593",
-    "avgEngagement": 60.65464266516204,
+    "lastSeenId": "2131262054640271608",
+    "avgEngagement": 77.85824986561343,
     "lastAlertUnix": 1793200062
   },
   "cryptotea": {
