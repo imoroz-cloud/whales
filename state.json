@@ -2118,9 +2118,17 @@
       "0x3e7b0b8c7208c28bf587a423af1cd175f8dbd662e0e9662e00a893e023348f31",
       "0x32440349dcc17f2a944f635170f54a92090c211a3daf250c6700e847ce35755b",
       "0xb975edbd0ba85476be9bc486fa8b6b3da89b3b6d279091a2fa7e16a3bfa94f7a",
-      "0x244436c1e51049f703f50830fbb0af98ae910198faa1c9be9ba85550e9e439b7"
+      "0x244436c1e51049f703f50830fbb0af98ae910198faa1c9be9ba85550e9e439b7",
+      "0x2647047ddda687e23b3f1e0706564e7fdede8639b0567105f350f22ce416d571"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 8645.11968656694,
+        "tokenAmount": 131909158102.381,
+        "txHash": "0x2647047ddda687e23b3f1e0706564e7fdede8639b0567105f350f22ce416d571",
+        "timestamp": "2026-12-11T17:11:23Z"
+      }
+    ]
   },
   "ADI": {
     "initialized": true,
