@@ -13,8 +13,8 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2131298236660936855",
-    "avgEngagement": 67.86511329213602,
+    "lastSeenId": "2131313315708043550",
+    "avgEngagement": 71.11390551314665,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
@@ -25,8 +25,8 @@
   },
   "coinmarketcap": {
     "initialized": true,
-    "lastSeenId": "2131277254017818673",
-    "avgEngagement": 93.79253344533669,
+    "lastSeenId": "2131313077060591861",
+    "avgEngagement": 92.35477341173568,
     "lastAlertUnix": 1793174843
   },
   "coingecko": {
@@ -43,8 +43,8 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2131260884571857074",
-    "avgEngagement": 45.18285082037512,
+    "lastSeenId": "2131310753927884999",
+    "avgEngagement": 44.82799557426259,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1796976465
+    "lastCheckUnix": 1796980060
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -204,14 +204,14 @@
   },
   "babydoge": {
     "initialized": true,
-    "lastSeenId": "2131288642668593584",
-    "avgEngagement": 53.802659989485065,
+    "lastSeenId": "2131312149926707433",
+    "avgEngagement": 33.19631237639337,
     "lastAlertUnix": 1792490849
   },
   "ashcrypto": {
     "initialized": true,
-    "lastSeenId": "2131291907531886596",
-    "avgEngagement": 509.1893135298769,
+    "lastSeenId": "2131304470982299928",
+    "avgEngagement": 468.3325194709138,
     "lastAlertUnix": 1793189249
   },
   "cryptowendyo": {
@@ -228,8 +228,8 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2131241312921731382",
-    "avgEngagement": 192.8873975575205,
+    "lastSeenId": "2131313126532624609",
+    "avgEngagement": 213.0403773622295,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
@@ -382,8 +382,8 @@
   },
   "coinoswap": {
     "initialized": true,
-    "lastSeenId": "2130966166063530289",
-    "avgEngagement": 0.5309175930902511,
+    "lastSeenId": "2131305594871030098",
+    "avgEngagement": 0.37164231516317575,
     "lastAlertUnix": 1791983322
   },
   "cyphergoatcom": {
