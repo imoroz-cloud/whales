@@ -1557,14 +1557,7 @@
       "0xe4c8b9a6ba107febf0eaabb6b76fb90a6df771dc3716be8e1bb19352ef4968e4",
       "0xee712f308bfe60edca3c7cea4568fac619556df97f37c7d5da1ca2689d64fe79"
     ],
-    "pending": [
-      {
-        "usd": 4335.9368003524,
-        "tokenAmount": 1712638.85024133,
-        "txHash": "0xe4c8b9a6ba107febf0eaabb6b76fb90a6df771dc3716be8e1bb19352ef4968e4",
-        "timestamp": "2026-12-10T23:42:13Z"
-      }
-    ]
+    "pending": []
   },
   "PEPE": {
     "initialized": true,
