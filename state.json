@@ -238,9 +238,18 @@
       "zM8MFwfdvDmYC3RgATiqekC5K8UbwG7BvsqMKezd7ax6USfJSX2M7iSjMcLpYJHi4dCmXWyocFE4E7SrcGruPU2",
       "5KAuk8JRyDN1JWwTfN7KTEbtpBMeGWKvhua5baUySXPqFwK7RaaDXrPJ9pifdBTLX3oeUHJ4j92SUcbjpSBMDvsX",
       "Jqs3B1uZppkr8vRFhBGfmAzeaYVfBmYr4oLMqJ1ysz3g8JztnBGnCJYRGgiR2wZAiTCQkgUFJfFEji71BSu8iWv",
-      "3dani7ATHs1Qmg6E1cgHHrAURdmnFDnf2tzT9zDPoS5YdqdcXNjaNiJzL1hBsEJ7YQuW819gkXskAf3bXmtXUbda"
+      "3dani7ATHs1Qmg6E1cgHHrAURdmnFDnf2tzT9zDPoS5YdqdcXNjaNiJzL1hBsEJ7YQuW819gkXskAf3bXmtXUbda",
+      "5PSfbV9HUWGeRqQPqptn8P9UWmWWq8eNygun3Mn6Sxc7ZPU2zyFKiSSncHrm3jzZ1scsjFzAYAV9fUbAkBBJDoLM",
+      "5Vy4cBmwoN5RNh5ajw36NsVM91aaFYcMaPVuhWhQRSxm321hcYqRDGvk478hhg5UHtS1KcKyP73eT7EoaCVK3pKd"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 4984.620570641888,
+        "tokenAmount": 336626.45781034,
+        "txHash": "5Vy4cBmwoN5RNh5ajw36NsVM91aaFYcMaPVuhWhQRSxm321hcYqRDGvk478hhg5UHtS1KcKyP73eT7EoaCVK3pKd",
+        "timestamp": "2026-12-11T15:07:40Z"
+      }
+    ]
   },
   "SHIB": {
     "initialized": true,
