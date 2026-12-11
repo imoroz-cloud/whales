@@ -241,7 +241,9 @@
       "3dani7ATHs1Qmg6E1cgHHrAURdmnFDnf2tzT9zDPoS5YdqdcXNjaNiJzL1hBsEJ7YQuW819gkXskAf3bXmtXUbda",
       "5PSfbV9HUWGeRqQPqptn8P9UWmWWq8eNygun3Mn6Sxc7ZPU2zyFKiSSncHrm3jzZ1scsjFzAYAV9fUbAkBBJDoLM",
       "5Vy4cBmwoN5RNh5ajw36NsVM91aaFYcMaPVuhWhQRSxm321hcYqRDGvk478hhg5UHtS1KcKyP73eT7EoaCVK3pKd",
-      "2rEefie3FS2HSPFuoDnKv5JTKPVcTsPQxuP56RBtxs492BqXmCGqrX7kHcpmcVGYwgTtqdjhHXktJHrzA64xeXuw"
+      "2rEefie3FS2HSPFuoDnKv5JTKPVcTsPQxuP56RBtxs492BqXmCGqrX7kHcpmcVGYwgTtqdjhHXktJHrzA64xeXuw",
+      "2Y55q421B5wV5HJCvouS4qvASwBWbsRrmQTPKNoRXyGVYozmU1FvyfycT35kXTXWyu2shF3qwhFEUz1g9grzDLoa",
+      "5iS4zycLt15rqE5mJYEWgmPgqZ1Vducin4dyMHhF2bUBjfuRUMJFGf4cVGAJoFaA8mcKLPSHgwimx4mqmL5FcLyQ"
     ],
     "pending": [
       {
@@ -255,6 +257,12 @@
         "tokenAmount": 294801.475098514,
         "txHash": "2rEefie3FS2HSPFuoDnKv5JTKPVcTsPQxuP56RBtxs492BqXmCGqrX7kHcpmcVGYwgTtqdjhHXktJHrzA64xeXuw",
         "timestamp": "2026-12-11T15:15:05Z"
+      },
+      {
+        "usd": 5003.534016437295,
+        "tokenAmount": 278667.882770501,
+        "txHash": "2Y55q421B5wV5HJCvouS4qvASwBWbsRrmQTPKNoRXyGVYozmU1FvyfycT35kXTXWyu2shF3qwhFEUz1g9grzDLoa",
+        "timestamp": "2026-12-11T15:16:26Z"
       }
     ]
   },
