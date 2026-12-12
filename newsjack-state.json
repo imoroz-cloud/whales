@@ -13,8 +13,8 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2131760784107548795",
-    "avgEngagement": 140.81120799776244,
+    "lastSeenId": "2131776445789659548",
+    "avgEngagement": 146.2678455984337,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
@@ -25,8 +25,8 @@
   },
   "coinmarketcap": {
     "initialized": true,
-    "lastSeenId": "2131766072994931133",
-    "avgEngagement": 68.02491710873512,
+    "lastSeenId": "2131781200746328242",
+    "avgEngagement": 57.51744197611458,
     "lastAlertUnix": 1793174843
   },
   "coingecko": {
@@ -43,8 +43,8 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2131765490695414255",
-    "avgEngagement": 25.650308453255477,
+    "lastSeenId": "2131770580588245127",
+    "avgEngagement": 32.42865114209518,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
@@ -85,8 +85,8 @@
   },
   "apompliano": {
     "initialized": true,
-    "lastSeenId": "2131746924109701446",
-    "avgEngagement": 235.10256310388183,
+    "lastSeenId": "2131782278023917857",
+    "avgEngagement": 169.37179417271727,
     "lastAlertUnix": 1793066844
   },
   "saylor": {
@@ -103,8 +103,8 @@
   },
   "100trillionusd": {
     "initialized": true,
-    "lastSeenId": "2130279097930600608",
-    "avgEngagement": 625.7370009835187,
+    "lastSeenId": "2131775000713535803",
+    "avgEngagement": 550.515900688463,
     "lastAlertUnix": 1790165246
   },
   "sassal0x": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1797088060
+    "lastCheckUnix": 1797091673
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -228,8 +228,8 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2131766024764530732",
-    "avgEngagement": 311.3171166741836,
+    "lastSeenId": "2131777345128394950",
+    "avgEngagement": 305.8219816719285,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
@@ -337,8 +337,8 @@
   },
   "moonpay": {
     "initialized": true,
-    "lastSeenId": "2131729935928574418",
-    "avgEngagement": 688.5010951663276,
+    "lastSeenId": "2131775352112628215",
+    "avgEngagement": 588.4507666164293,
     "lastAlertUnix": 1793131670
   },
   "houdiniswap": {
@@ -437,8 +437,8 @@
   },
   "pudgypenguins": {
     "initialized": true,
-    "lastSeenId": "2131441153736061018",
-    "avgEngagement": 234.2882312618663,
+    "lastSeenId": "2131770871731663009",
+    "avgEngagement": 211.70176188330638,
     "lastAlertUnix": 1790881688
   },
   "ponkehq": {
