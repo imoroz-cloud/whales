@@ -874,14 +874,7 @@
       "311zaPga9AGuDCLVUavsgx3EN83L3JFAWGDKU4q7xgs22dLNY9VEN7HkXTQN4b4RffktM69btvhWVjwmpdpimLEY",
       "4weVzFPNbsRbfUp87RWjcMSczQmih1vTraXVditSGGywcnMj9rfcFPayrs3QGDAWPBc9BwsLrMo935nBr5p1RFZx"
     ],
-    "pending": [
-      {
-        "usd": 6647.199516223035,
-        "tokenAmount": 2048864.962377,
-        "txHash": "4weVzFPNbsRbfUp87RWjcMSczQmih1vTraXVditSGGywcnMj9rfcFPayrs3QGDAWPBc9BwsLrMo935nBr5p1RFZx",
-        "timestamp": "2026-12-13T17:12:48Z"
-      }
-    ]
+    "pending": []
   },
   "APU": {
     "initialized": true,
@@ -1471,7 +1464,13 @@
       "0x4f9fc6f8e9efc50c6d77743ccd574b4a5b85cd49e26a66e822d353e75490c7e9",
       "0x64ee547450095f6ef0ff3b1971952aeecc21ab4a0ecf4e16a7e9452d4f7b2974",
       "0x36d8309bf12a08f1bea70eeaeeaf93b3bb2904fe37b845a62947d9a477b32979",
-      "0x3ac64c064a476ef1fe4529ca78ca3909c40692953cf6457b672ba2d62127e61d"
+      "0x3ac64c064a476ef1fe4529ca78ca3909c40692953cf6457b672ba2d62127e61d",
+      "0xfa66db8af88e0d4e2e7d732c50ad0157817877c750121586266ad60411f2eba6",
+      "0x5f8856a1add1e59b7bc2c0d3840458b8cb68f165e9f2636dafc79be09438d97d",
+      "0xfbb18bee42eb6fdaeb64b4b5e70125fbbd84dbf737e52b400fd9fe252586365f",
+      "0xc532e05f4c37d1a7861c45770888d5b94698e80701892ce98452d6ca6855f629",
+      "0x33d2fabec051aa73fbf998eb1c2519bdc849f473f951348d95d332eab97e7283",
+      "0x5025b38cf8134cc78101a1857603dab7cddb6a32f7cc46abe80221573f0edbbf"
     ],
     "pending": []
   },
