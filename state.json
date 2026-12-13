@@ -2199,7 +2199,8 @@
       "0xfc40983318d59f8f3ec608f146ef017a9ed3a6439c9a898471329fc79a9d34d1",
       "0x8367420c2c2dc286ab0e000510fc61a6d818cf7b8c66e84625c63ddfe7ca49ee",
       "0x837770bd06df6acf05705c6a7b423c1e9fccf57bc6219b298757f8d5ec7d8093",
-      "0xc6f288621c90cdf76e789b6541c0791a827ab01196da475f6f7af0141df9a093"
+      "0xc6f288621c90cdf76e789b6541c0791a827ab01196da475f6f7af0141df9a093",
+      "0x0b3fc67ea06c445c696a3ba23ef3aa00a306b2e726b87489666ae1ba524fdce7"
     ],
     "pending": [
       {
@@ -2219,6 +2220,12 @@
         "tokenAmount": 166588819432.891,
         "txHash": "0xfc40983318d59f8f3ec608f146ef017a9ed3a6439c9a898471329fc79a9d34d1",
         "timestamp": "2026-12-13T07:53:35Z"
+      },
+      {
+        "usd": 23841.7647395058,
+        "tokenAmount": 440169323693.508,
+        "txHash": "0x0b3fc67ea06c445c696a3ba23ef3aa00a306b2e726b87489666ae1ba524fdce7",
+        "timestamp": "2026-12-13T10:00:47Z"
       }
     ]
   },
