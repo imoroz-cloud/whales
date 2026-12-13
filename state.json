@@ -2171,28 +2171,13 @@
       "0x20fe44a39b26b556402ff0116c10e183c329339410c5ea71dc50edf7d7d26662",
       "0xa10f389a0aae595c38a5204d6cd769ea22b786e2b370d597b26d19ff1031c944",
       "0xc938a23206b696b89632d47bd22860904977461c666b2dcfc701b55d06c5a0f7",
-      "0x8e5d7d596553d977f1e35859cff64ce925f3ffe99791613d1c25543b8c9e547d"
+      "0x8e5d7d596553d977f1e35859cff64ce925f3ffe99791613d1c25543b8c9e547d",
+      "0x96dc4b4a4b95256354501554b4c03c7879830d7a887c741f24455d82df681ed8",
+      "0xab333aae0e16b3a8271a2f27dc51344db94cb1b8a5e9e245caae6be37056cddf",
+      "0x427a142bbb9e00072cb588f2b0159138a5390c2ee49ee706b83e7169f74a7c97",
+      "0xfb0ddd728c939ce4b0e59d465ae752277f8c133c11138989de38692728cc42c8"
     ],
-    "pending": [
-      {
-        "usd": 10166.1300999175,
-        "tokenAmount": 177640434312.139,
-        "txHash": "0x9ca3f7508781e84242ae6dc0f940ac4bb7a102fae026643ce68383ee48ee92ba",
-        "timestamp": "2026-12-13T05:43:23Z"
-      },
-      {
-        "usd": 8549.09633483873,
-        "tokenAmount": 143592505879.329,
-        "txHash": "0x20fe44a39b26b556402ff0116c10e183c329339410c5ea71dc50edf7d7d26662",
-        "timestamp": "2026-12-13T05:50:47Z"
-      },
-      {
-        "usd": 9824.30703361434,
-        "tokenAmount": 163059868153.96,
-        "txHash": "0xa10f389a0aae595c38a5204d6cd769ea22b786e2b370d597b26d19ff1031c944",
-        "timestamp": "2026-12-13T05:50:59Z"
-      }
-    ]
+    "pending": []
   },
   "ADI": {
     "initialized": true,
