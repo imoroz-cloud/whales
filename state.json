@@ -1587,7 +1587,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x50507946000134a88708538e2adfd5784fe30057c00c31b570cb5a11ed1152ef",
       "0x43cebb943f64fea60770e934ad7a4ce18ef587e95a0276eb8463d4fe1ca9756e",
       "0x3fbc4a12c9ada1c0904cd1bbd0a2b8cf9082c5d4dc98b48f7feabac8d9d0623f",
       "0xacefc95a279303beab62137a2bb8184bc3bca9b1e38580c7d6b7f2e87e45f6e1",
@@ -1886,7 +1885,8 @@
       "0x4514199a5253baa72dfa34f8b207304fd9c6f34e9dd89b34885f8bd6ce622185",
       "0xb04581525975f5c12fc8d7575cf6958554cdcccd10215d7079986f27bf9a4a72",
       "0xd15958c23be090815de45b559c0e8e859fa88d3ea0084503ced70b8dbd014861",
-      "0x3b415fed56bf5a0b53227243a7e10bd8036fd95f82d641508b35387b7acc0e71"
+      "0x3b415fed56bf5a0b53227243a7e10bd8036fd95f82d641508b35387b7acc0e71",
+      "0x28dd7cf07af1c3d53d779579ef0b68a13403df29efb4c49f4e4cda9aafaea811"
     ],
     "pending": [
       {
@@ -1906,6 +1906,12 @@
         "tokenAmount": 1863458328.6575,
         "txHash": "0xb04581525975f5c12fc8d7575cf6958554cdcccd10215d7079986f27bf9a4a72",
         "timestamp": "2026-12-13T13:13:59Z"
+      },
+      {
+        "usd": 6883.38956870778,
+        "tokenAmount": 1881868049.68965,
+        "txHash": "0x28dd7cf07af1c3d53d779579ef0b68a13403df29efb4c49f4e4cda9aafaea811",
+        "timestamp": "2026-12-13T15:37:35Z"
       }
     ]
   },
