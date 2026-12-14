@@ -573,7 +573,6 @@
   "PENGU": {
     "initialized": true,
     "seenHashes": [
-      "2VLbSLMjwU2WhP1BmJ4fU1nViundZ3VaA4qM4SWFRABM8hFGuKJdP8BXcyF7jU8JH6u9EPecoqKrPJdGgdxC8J5F",
       "w9mE3T5X4qz5UHuxTF1ttnMffgncaYsnCb4ogK7FX8CBgWeNoDsT7CZ9KbnL6CoBoZA5iP4Y8B16obLcpuyNVjC",
       "4dMVTjiGb3osZCR6DubmQ1WjPmHc5ZfNLmpMoqcuipyukQo2xEMr9ZyxX7usNR5Lh3bB83pJu8Zrpc3G9Gr2d7hA",
       "5zmjAVZT1KRib1Hsc5eZYTHVvypgPNHmGZDQe4NHmkSWMHuPCTLEWAg5JmowaXFJAPESGz1TAesnsTRxomHLzxUG",
@@ -872,7 +871,8 @@
       "3SSM3U44h2PCtcRH8nXeWAkQ7EJvSgHziRR9RiVkstuR3uFj6chew8LA9TcQRoHmRfaUZR7wPnrh3Uij1mMQ8T6y",
       "311zaPga9AGuDCLVUavsgx3EN83L3JFAWGDKU4q7xgs22dLNY9VEN7HkXTQN4b4RffktM69btvhWVjwmpdpimLEY",
       "4weVzFPNbsRbfUp87RWjcMSczQmih1vTraXVditSGGywcnMj9rfcFPayrs3QGDAWPBc9BwsLrMo935nBr5p1RFZx",
-      "311dewD9ukoztWHjWWiET69smJGn1iBtaXHZciGHPtmpoQJQ4w14TKGe3GXYLne8RkADsGDWpf2rrLt4KxfDHU7"
+      "311dewD9ukoztWHjWWiET69smJGn1iBtaXHZciGHPtmpoQJQ4w14TKGe3GXYLne8RkADsGDWpf2rrLt4KxfDHU7",
+      "4boSWtSqjZUbzmVdVpUvpckP71qAAJgGSPUpyzDbosh4ZcCySYLiPm19ZEbToaNXfFXaBkaja1pN8DXyv5J2G8sk"
     ],
     "pending": []
   },
@@ -1594,7 +1594,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x3f6ab7dc97bd785993b9f37fdd6dbaff9197aeef02eeb5063961e1d2cd04ffa9",
       "0x1910349b245738fc6f8e6f204618903af0f430bfa017bda95e6b499a9835b6ff",
       "0x8633959393903102f4b81299bbb6700bb2d8d583a15c405e4c230db994d11a30",
       "0xe0cef6a602cce904bbee9a26c5790a1b2bd123988d9044c275650d2058492572",
@@ -1893,7 +1892,8 @@
       "0xd6a7da648f9bae949b054500dc742c3597d1d5735374e41d5e35bd01d1480ab4",
       "0xcc7d20024e4827521f14aaf12f688c5ee435fb36315e4312fa6fcf43cf6987b6",
       "0xa8f51c9b20a67b67ba03aabdb20c1ef035ccb9fda8d429af5f3233651f9be510",
-      "0xcec2019722b36da15123925ce924d7127ea3289a1f4bd2bc40a8eb66beb0f739"
+      "0xcec2019722b36da15123925ce924d7127ea3289a1f4bd2bc40a8eb66beb0f739",
+      "0x2c8aa42cd0c9f839062cf17cfe694e36fe87c08ef4daddfa2bdbbf637ed092c3"
     ],
     "pending": []
   },
