@@ -2018,7 +2018,8 @@
       "2RUU752aKXwRPaP9CsCeqTReCwqRatVJ9Q3ijyXkDuMJsLHAVZ4b75zM32N4oUh75sReebqsYV4VeqgUgUouqTCf",
       "5Jv7rzZAZeNXavCBWAQWV54uCjchARBXCLG9oeKeCEN24xc2MxDhoFsuc1D5pTMuVtGR4gLEAEJo6Mw1TgNLyuTC",
       "2pD2AXBF33N2TzEPXELNf49zVCVyvxnBm8TrhdUqv9svLCuDA8HEyw9R9Bo8JvZ8WqCddEb5xdjKx1uvX9Q6p4jN",
-      "3NLH2CStq9s5yrGpsky2dy8zDAadAkCSPjfPYTixoSNt5gnTTmmR2SdSpmBRjh2krtCdvz5Mg8eQZMC2YgSgqdF1"
+      "3NLH2CStq9s5yrGpsky2dy8zDAadAkCSPjfPYTixoSNt5gnTTmmR2SdSpmBRjh2krtCdvz5Mg8eQZMC2YgSgqdF1",
+      "4TGEV7yyodLNFniGMnUGPkHdLdAm3U7aw2F4ZXHz6RX985jKXH1nT373RA82ny8kz74dhsML9C8nNAJQqHMA69vK"
     ],
     "pending": [
       {
@@ -2026,6 +2027,12 @@
         "tokenAmount": 365991.333305,
         "txHash": "2pD2AXBF33N2TzEPXELNf49zVCVyvxnBm8TrhdUqv9svLCuDA8HEyw9R9Bo8JvZ8WqCddEb5xdjKx1uvX9Q6p4jN",
         "timestamp": "2026-12-14T21:28:02Z"
+      },
+      {
+        "usd": 47709.76393188108,
+        "tokenAmount": 438940.640918,
+        "txHash": "4TGEV7yyodLNFniGMnUGPkHdLdAm3U7aw2F4ZXHz6RX985jKXH1nT373RA82ny8kz74dhsML9C8nNAJQqHMA69vK",
+        "timestamp": "2026-12-14T23:21:57Z"
       }
     ]
   },
