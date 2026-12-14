@@ -2216,9 +2216,19 @@
       "0x7b987e834bc4198baccc50691ca72e87e3eaec13cb486cd15f6b8882084046e9",
       "0xa45fc9e5bc08f321eb80446513ce33feed8e75ae877b5571e34ecc4a0ac3fa31",
       "0xe34735673f38393bff7ac35f1f255b552258cb465b07f96f0d6e18c393def00b",
-      "0xd08f8d3f3d840fcc7da5d993cdfbfc41bc854a19544cd06b0b4465fea4b8501f"
+      "0xd08f8d3f3d840fcc7da5d993cdfbfc41bc854a19544cd06b0b4465fea4b8501f",
+      "0x9e6b7a72b711400a4008cdd1ef0cc040f2ad8c3c30ea45c3556f7c591066c90f",
+      "0xd240f2bdf2b9bd24374bd737a5865af173d0ad9e30ffb165bbbf6438c6d1a37e",
+      "0x818a13eff296a1909b2085edbd13eb64b9348d3d83d07434c1c7053021c5492e"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 8863.54255179214,
+        "tokenAmount": 134945980985.196,
+        "txHash": "0x9e6b7a72b711400a4008cdd1ef0cc040f2ad8c3c30ea45c3556f7c591066c90f",
+        "timestamp": "2026-12-14T22:33:47Z"
+      }
+    ]
   },
   "ADI": {
     "initialized": true,
