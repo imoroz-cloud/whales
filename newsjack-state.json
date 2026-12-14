@@ -13,26 +13,26 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2132401473837215801",
-    "avgEngagement": 79.66395467272518,
+    "lastSeenId": "2132415831434834146",
+    "avgEngagement": 69.93533778963533,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
     "initialized": true,
-    "lastSeenId": "2132390273976336413",
-    "avgEngagement": 25.10208022778128,
+    "lastSeenId": "2132405449265930651",
+    "avgEngagement": 33.09001931161282,
     "lastAlertUnix": 1793196454
   },
   "coinmarketcap": {
     "initialized": true,
-    "lastSeenId": "2132400229815132196",
-    "avgEngagement": 88.1884825978073,
+    "lastSeenId": "2132414532425544034",
+    "avgEngagement": 74.9319378184651,
     "lastAlertUnix": 1793174843
   },
   "coingecko": {
     "initialized": true,
-    "lastSeenId": "2132357518081085543",
-    "avgEngagement": 135.67105644695724,
+    "lastSeenId": "2132409768383823971",
+    "avgEngagement": 166.06973951287006,
     "lastAlertUnix": 1793214442
   },
   "bitcoinmagazine": {
@@ -43,8 +43,8 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2132241229152649275",
-    "avgEngagement": 40.179819139217045,
+    "lastSeenId": "2132413698627018868",
+    "avgEngagement": 65.88811137821635,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
@@ -143,8 +143,8 @@
   },
   "inversebrah": {
     "initialized": true,
-    "lastSeenId": "2132342452061385118",
-    "avgEngagement": 27.82079711822643,
+    "lastSeenId": "2132416274093461757",
+    "avgEngagement": 22.4745579827585,
     "lastAlertUnix": 1793153250
   },
   "thecryptodog": {
@@ -161,8 +161,8 @@
   },
   "solana": {
     "initialized": true,
-    "lastSeenId": "2132342949002518778",
-    "avgEngagement": 232.2283458533425,
+    "lastSeenId": "2132404194992959559",
+    "avgEngagement": 409.75984209733974,
     "lastAlertUnix": 1793185658
   },
   "dogecoin": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1797239261
+    "lastCheckUnix": 1797242864
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -210,8 +210,8 @@
   },
   "ashcrypto": {
     "initialized": true,
-    "lastSeenId": "2132387908569161957",
-    "avgEngagement": 554.7019623698795,
+    "lastSeenId": "2132408249454645497",
+    "avgEngagement": 504.9913736589156,
     "lastAlertUnix": 1793189249
   },
   "cryptowendyo": {
@@ -228,14 +228,14 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2132396675972972612",
-    "avgEngagement": 177.06634564614956,
+    "lastSeenId": "2132415802804727918",
+    "avgEngagement": 142.24644195230468,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
     "initialized": true,
-    "lastSeenId": "2132221083965362636",
-    "avgEngagement": 21.65230318405797,
+    "lastSeenId": "2132415825785266270",
+    "avgEngagement": 16.956612228840577,
     "lastAlertUnix": 1793174869
   },
   "coinify": {
@@ -268,8 +268,8 @@
   },
   "coolwallet": {
     "initialized": true,
-    "lastSeenId": "2132292951896457486",
-    "avgEngagement": 1.915732882425581
+    "lastSeenId": "2132414375034257680",
+    "avgEngagement": 1.3410130176979067
   },
   "trocadorapp": {
     "initialized": true,
@@ -349,8 +349,8 @@
   },
   "onekeyhq": {
     "initialized": true,
-    "lastSeenId": "2132320361236824370",
-    "avgEngagement": 3.111543544738654,
+    "lastSeenId": "2132409027279892720",
+    "avgEngagement": 12.378080481317056,
     "lastAlertUnix": 1791558466
   },
   "cryptorubic": {
@@ -393,8 +393,8 @@
   },
   "coinstoreexc": {
     "initialized": true,
-    "lastSeenId": "2132398401635684671",
-    "avgEngagement": 1.228336698471323,
+    "lastSeenId": "2132402716471435551",
+    "avgEngagement": 2.359835688929926,
     "lastAlertUnix": 1792829254
   },
   "bitexly": {
@@ -517,8 +517,8 @@
   },
   "gordongekko": {
     "initialized": true,
-    "lastSeenId": "2132381635819741375",
-    "avgEngagement": 105.7490758093884,
+    "lastSeenId": "2132413282329808988",
+    "avgEngagement": 53.228553101834144,
     "lastAlertUnix": 1793185684
   }
 }
