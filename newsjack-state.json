@@ -1,8 +1,8 @@
 {
   "watcherguru": {
     "initialized": true,
-    "lastSeenId": "2133040313849512387",
-    "avgEngagement": 3261.1856202179138,
+    "lastSeenId": "2133081256556384449",
+    "avgEngagement": 2312.529934152539,
     "lastAlertUnix": 1793196445
   },
   "wublockchain": {
@@ -13,14 +13,14 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2133064806957539329",
-    "avgEngagement": 65.5059817082954,
+    "lastSeenId": "2133079925003309449",
+    "avgEngagement": 63.17793103706473,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
     "initialized": true,
-    "lastSeenId": "2133023716653289622",
-    "avgEngagement": 7.403317470998668,
+    "lastSeenId": "2133070470652317912",
+    "avgEngagement": 11.782322229699066,
     "lastAlertUnix": 1793196454
   },
   "coinmarketcap": {
@@ -43,14 +43,14 @@
   },
   "whale_alert": {
     "initialized": true,
-    "lastSeenId": "2133059661104345455",
-    "avgEngagement": 56.24968912768767,
+    "lastSeenId": "2133073798454718579",
+    "avgEngagement": 54.652347672566954,
     "lastAlertUnix": 1793203643
   },
   "lookonchain": {
     "initialized": true,
-    "lastSeenId": "2133030071116112207",
-    "avgEngagement": 126.35661569467341,
+    "lastSeenId": "2133078035255681174",
+    "avgEngagement": 113.84474169038997,
     "lastAlertUnix": 1793185645
   },
   "hupzy_agent": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1797397662
+    "lastCheckUnix": 1797401257
   },
   "bitcoinarchive": {
     "initialized": true,
