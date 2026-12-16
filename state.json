@@ -1605,10 +1605,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0xb1f0505a5a6756f449740a68371da543b343217e29b20018be01ab1a37fdb9ed",
-      "0x10edcba4fa3285aa7497a8b61158e2bc536d6d3fcba409c2ce6a5f9ed79b6ff2",
-      "0x929a7c3c38d2b61890ec0d08056e4f2ee5b5d222f6596517c587970936b11661",
-      "0x3c23d6da1692e1d56120e4af695a105ff76928870a4043cb5aa0747826eb6c9c",
       "0x506a0b6d74e9713f47e844738ef834a44ddcf80b69b30fb75c56c8b7c533c6fd",
       "0x14af0cd752d15f940a31ea8fd428f73d78ff5dc4597fdc0edeab760ee2458fbc",
       "0xb589bd522312d5410f979ecb0fd26bc75ba46c161f8b1552ceb63873eadec152",
@@ -1904,22 +1900,13 @@
       "0x8355624eaa4681f537c02d138fc241cf6453b537e8d6fae23ba21d839595fdcc",
       "0xc0e99d6eb2c97da216d56047a33f0801089cb9d4641ad11bdde4523dec687dd8",
       "0x6468d490ba3c6ac7eff43d2e1fda9fe457fd29ac8bb2f72e39c28f0fad1255fc",
-      "0x58df726c2af86a2140045f5db314b10a488540443fed8f9d1f2fcc5aa3f9c713"
+      "0x58df726c2af86a2140045f5db314b10a488540443fed8f9d1f2fcc5aa3f9c713",
+      "0xf21355da20d089882c545d192b19933715eaed9c0fc05c37f1d17ed0a6b1972a",
+      "0x6c548a7fff8ff35330c900fc3ac4ad68c2092546cbad5e4f4986ebef3f8fd809",
+      "0x32207ae8ca297fe96e3bc3081140d3f1daaadeb0ee715e76346b69f6caef3c59",
+      "0xfc652850fd062d74b1f9feb820ae1ea6fc93ec7ea40585c05b56447b6473c41a"
     ],
-    "pending": [
-      {
-        "usd": 8356.41241850904,
-        "tokenAmount": 2366873435.78856,
-        "txHash": "0x6468d490ba3c6ac7eff43d2e1fda9fe457fd29ac8bb2f72e39c28f0fad1255fc",
-        "timestamp": "2026-12-16T05:10:11Z"
-      },
-      {
-        "usd": 9715.56300579518,
-        "tokenAmount": 2746174656.28542,
-        "txHash": "0x58df726c2af86a2140045f5db314b10a488540443fed8f9d1f2fcc5aa3f9c713",
-        "timestamp": "2026-12-16T05:11:11Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
