@@ -1605,11 +1605,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x7be61be7a0028f19bd12d35624f357d1ea94d8b0e9df2d9f99ef25827afb07c6",
-      "0xd570bc3955b63aebc31e8eaa858d7baa3f9cec229a654c632ded95de788323ba",
-      "0x80e576aed375d4d5a7649d46106f5dbf4d5572a1865e94f2806cdf9ac6f8f41c",
-      "0xf839ce74871d351e728119eb7246052fb235d9c6454fa262e23cbf9575cb4383",
-      "0x59c7abfb17a515e097be05a157314d87d42c88541caef7fb2399b2cd0f9fa7e4",
       "0xb8facc2f2691f2c57691c1cce84d2589df7123c3e7a30f1325e51c132a36b471",
       "0x6ad0528fcc16598e0723743e43641578c672421268974ab1753dcdc30d380e71",
       "0xc6da6a19a964b1d951bac0442fa7e6dc91c7bfae0896a0fba55c0a9c93f6c413",
@@ -1904,28 +1899,14 @@
       "0xa324baa2a362cb7806fc01f4ef69f83d5bc2a0956d1690f2b8687a19c72bbb7b",
       "0xacb9a54d49987048abd004892481bc94fa34f5bc7adc1b5867891f6a8b18a8df",
       "0x3123de89df4135ba7a9413cb07c02cea2bff823c7c04ae00003473ef26311b89",
-      "0xa8ee1f2cf5384a0686385b340fd0a037750db371b8bab5ee3081febd6387bc29"
+      "0xa8ee1f2cf5384a0686385b340fd0a037750db371b8bab5ee3081febd6387bc29",
+      "0x3594a06aa44e2eab57cffc606831520428a6910392359def0ab65e5330dec0fe",
+      "0x3d7b53fc75d2981106ae8a79b8c6fe3b2cc17030f76217e592dd24ea6ed821d8",
+      "0xc6ef90dfb42d80e551629d41a9810f5d6a7e1238d65be9c25466fb36267e623a",
+      "0x3b555c25a335c8ff9396f906ef9ed708d0911bbe1560feac9b3f1b64b4e7cf40",
+      "0xf2f3170f269b8ce260846b44e3daa857a753827ed0e8c1b97f797307f6c48fa7"
     ],
-    "pending": [
-      {
-        "usd": 6172.81425699322,
-        "tokenAmount": 1626479765.30196,
-        "txHash": "0xd735f0f1793cd7c8efdbf7cd39e8e6478597d96aac583ed9e26ed2f052a342a1",
-        "timestamp": "2026-12-17T15:46:59Z"
-      },
-      {
-        "usd": 7472.66520383594,
-        "tokenAmount": 1963260824.12073,
-        "txHash": "0x629633eed5851ac75bc0d27b7dfe611358764d4b32c74557a8cd6a73f83b25d1",
-        "timestamp": "2026-12-17T15:47:23Z"
-      },
-      {
-        "usd": 8442.94646978521,
-        "tokenAmount": 2223447385.19357,
-        "txHash": "0x3123de89df4135ba7a9413cb07c02cea2bff823c7c04ae00003473ef26311b89",
-        "timestamp": "2026-12-17T15:51:59Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
