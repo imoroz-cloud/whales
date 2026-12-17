@@ -1483,14 +1483,7 @@
       "0xd32a4127c89a531403d8fa9b3dcc82316ab2fcc0796214d294f6bef057634d4e",
       "0x6cc8c4a3b265ad1ce38cc7671592b19135d7da169b4391974b7cea68e023499f"
     ],
-    "pending": [
-      {
-        "usd": 5920.10969499391,
-        "tokenAmount": 385120122.517479,
-        "txHash": "0xd32a4127c89a531403d8fa9b3dcc82316ab2fcc0796214d294f6bef057634d4e",
-        "timestamp": "2026-12-17T03:12:35Z"
-      }
-    ]
+    "pending": []
   },
   "BRETT": {
     "initialized": true,
