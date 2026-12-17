@@ -1605,7 +1605,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x530f8427cf794d08f53dfd2c81df31b9026ce91f16a1a3b2a1292c88f20b21a7",
       "0x5fead670bdc2daeef4c62971f5be4748fd33fc2a9f17cf6b55a188974901b090",
       "0x5d3eca8bb5e06c4b5a4e40e77d140f972b77e4716417f7e9fcc4e8251e5d8df8",
       "0x84f6af9cd253605101dd38abff439997a8ab22fd5d264ef7ec7cd76301f9acce",
@@ -1904,7 +1903,8 @@
       "0xd9d8fa06534e2d4e390edef70c4587987717540f24fc5f84f341299c66ae734f",
       "0x47fc421a37d5bc12ae3dd2c6b1c53a2b6f0dd932934c2e930af7adecb8c7c75e",
       "0x116b0461a6327f0c540b1293e0201b5e76cc62a0a2c16fce9fec9f0d0840a253",
-      "0xb9dedb8a55a6ef360fe371d013eb347926a4c97e7ad2aff0acf4ebf97780e6dd"
+      "0xb9dedb8a55a6ef360fe371d013eb347926a4c97e7ad2aff0acf4ebf97780e6dd",
+      "0xbd6a63faebfbb065d5704cf489cc64ab3013fb57a5c7b150a763b8a03372b912"
     ],
     "pending": [
       {
