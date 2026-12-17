@@ -176,12 +176,12 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1797512864
+    "lastCheckUnix": 1797516465
   },
   "bitcoinarchive": {
     "initialized": true,
-    "lastSeenId": "2133367760218644826",
-    "avgEngagement": 62.305892222487316,
+    "lastSeenId": "2133557706958971311",
+    "avgEngagement": 99.71412455574112,
     "lastAlertUnix": 1793146049
   },
   "zelcore_io": {
@@ -192,8 +192,8 @@
   },
   "coindesk": {
     "initialized": true,
-    "lastSeenId": "2133508801290506701",
-    "avgEngagement": 76.34011907426799,
+    "lastSeenId": "2133559086990110857",
+    "avgEngagement": 62.438083351987586,
     "lastAlertUnix": 1793192882
   },
   "litecoin": {
@@ -210,14 +210,14 @@
   },
   "ashcrypto": {
     "initialized": true,
-    "lastSeenId": "2133524512151154921",
-    "avgEngagement": 435.4098910240152,
+    "lastSeenId": "2133552947267334511",
+    "avgEngagement": 557.9869237168107,
     "lastAlertUnix": 1793189249
   },
   "cryptowendyo": {
     "initialized": true,
-    "lastSeenId": "2133532676414189697",
-    "avgEngagement": 32.82251068854626,
+    "lastSeenId": "2133563290139967505",
+    "avgEngagement": 37.593030237387666,
     "lastAlertUnix": 1793200062
   },
   "cryptotea": {
@@ -228,8 +228,8 @@
   },
   "cryptorover": {
     "initialized": true,
-    "lastSeenId": "2133547857894322334",
-    "avgEngagement": 200.46176165167975,
+    "lastSeenId": "2133563939686678872",
+    "avgEngagement": 151.7232331561758,
     "lastAlertUnix": 1793200052
   },
   "bscgemsalert": {
@@ -421,8 +421,8 @@
   },
   "magnofinance": {
     "initialized": true,
-    "lastSeenId": "2133207588716302369",
-    "avgEngagement": 25.350386270058667
+    "lastSeenId": "2133559028685152407",
+    "avgEngagement": 19.84527038904107
   },
   "eidex_official": {
     "initialized": true,
@@ -487,14 +487,14 @@
   },
   "floki": {
     "initialized": true,
-    "lastSeenId": "2133236368633688394",
-    "avgEngagement": 93.458938388673,
+    "lastSeenId": "2133563269948305636",
+    "avgEngagement": 75.9212568720711,
     "lastAlertUnix": 1793174889
   },
   "runonflux": {
     "initialized": true,
-    "lastSeenId": "2133509861895991805",
-    "avgEngagement": 8.438951953125315,
+    "lastSeenId": "2133562852707573933",
+    "avgEngagement": 7.10726636718772,
     "lastAlertUnix": 1793200083
   },
   "vechainofficial": {
