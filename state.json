@@ -1482,9 +1482,17 @@
       "0xbda4fefc22b8b4af2cfb3a9ae3bf26ea10ed01700f6f83c0215a530c9fdcc2a7",
       "0xd32a4127c89a531403d8fa9b3dcc82316ab2fcc0796214d294f6bef057634d4e",
       "0x6cc8c4a3b265ad1ce38cc7671592b19135d7da169b4391974b7cea68e023499f",
-      "0xebad81f60b63f3d6e209182ad85f706c9d87db4322492694d593448d4b0c0655"
+      "0xebad81f60b63f3d6e209182ad85f706c9d87db4322492694d593448d4b0c0655",
+      "0x3f9c4a8883813f3ccc362831033fb72da2d951f2b9112a52ddf700718abfe52f"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 4197.01412100666,
+        "tokenAmount": 274401645.09981,
+        "txHash": "0x3f9c4a8883813f3ccc362831033fb72da2d951f2b9112a52ddf700718abfe52f",
+        "timestamp": "2026-12-17T23:21:38Z"
+      }
+    ]
   },
   "BRETT": {
     "initialized": true,
