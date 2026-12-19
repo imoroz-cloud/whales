@@ -581,9 +581,6 @@
   "PENGU": {
     "initialized": true,
     "seenHashes": [
-      "U13PDrH2Q5SjwrkepEw2kdaciaXDbHduGtnPNqBM5W596LLPt9iSAq5xt92NVNAww6qVA3UnZnKQH6N5AFyAmXk",
-      "qMNzNQtyC9Qm1G4LYrwk1LomZUbDWLknQUoYUzRiSMrBmi3uYSHHkvRwiWgxjyiKCkvacLKcSpa7Dxe3gwdnAm2",
-      "5wRjcgE9XpQXvjRR7hzQtPJ9dPNCfmsHyCaJGdkGDa1GiNDVfqeH6GzDKo2CYFCrQTM2RMwnzLBnyYZzZhYAe6CP",
       "TT7ZHH99TZ7LGR8CA43eKFCEbwHUdeKHxkWiEEf9UhwFGSbttfmz5KHSJ55VFpBZtt3uzpHqMwLisZQi1eyrfbv",
       "444Pf8FLVxsF8hbch8HkMfpnwgzNdkBqz5aZrxediR2DZwp3GU7GPRdU85FspmuEC9GEv4ggJiEDBbMCPX95kHQX",
       "3XkhoBjWsaDVwpSUzvpw68ayn7WvJ6uNGfUZWVadedx3te8cTKsH1vj8Cxo85kdu2zE3kcbb27bSVGV14oN5p1QS",
@@ -880,9 +877,25 @@
       "WXityUzGGxJKc4ruCnXjPhk1AdpT3kQ64JFiTFrP3DC48e81YdaTh58QujY4qZi8wuuFgefynDGcuBeSkNBMS7C",
       "5cJ6JW8yvDYCsmkx4Ljh4K64muyBpGUYBaiavL5i5iZxDahgL722vvVb2DoF4JFg3fvwXQW7yd4rFLwBM5K1KxFG",
       "tNY9hhmC9GQQwL1rPqbpU2H6JJ3DSFK4yjJgKKdH8GCdE4DgRTX9U9ZNJqe8vAdEnmofJLhrEeLync9sS18okqy",
-      "24TTVtcBQTzEJ5efCG2XzMeQurYjN489cvja8V67YR7KXHtKFLJXTgAiFLPNRUB4fz6sG8QtiR1fjyQ59vcFk5Wv"
+      "24TTVtcBQTzEJ5efCG2XzMeQurYjN489cvja8V67YR7KXHtKFLJXTgAiFLPNRUB4fz6sG8QtiR1fjyQ59vcFk5Wv",
+      "3P19TU2tWTroR5fzHVTJWjV8k6WKtqLZTdQbb2KnkudNNFzaH6mx5mg7MENhxqQaQhAVK9LDKLV7HNFZmuSpyZn8",
+      "42BJzgsA9aC3z7TUnRZmHm7Mj3NXXJ5xUergHFTqk3fWkjTNga6T5JWuaPef2H9dDg9NZr64Uq2tmFg8gdfpSkDd",
+      "dEgV4SiE9DsAEVdDTk3vKKTW3hysh3mcpy2fVoxjywW5X9CFaSZSjWJynArK6S6X8T3RoR8dz478wK7Svz2cGJp"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 4641.111294443067,
+        "tokenAmount": 1370538.673064,
+        "txHash": "3P19TU2tWTroR5fzHVTJWjV8k6WKtqLZTdQbb2KnkudNNFzaH6mx5mg7MENhxqQaQhAVK9LDKLV7HNFZmuSpyZn8",
+        "timestamp": "2026-12-19T18:48:15Z"
+      },
+      {
+        "usd": 6917.244604329484,
+        "tokenAmount": 2043341.265136,
+        "txHash": "42BJzgsA9aC3z7TUnRZmHm7Mj3NXXJ5xUergHFTqk3fWkjTNga6T5JWuaPef2H9dDg9NZr64Uq2tmFg8gdfpSkDd",
+        "timestamp": "2026-12-19T18:48:15Z"
+      }
+    ]
   },
   "APU": {
     "initialized": true,
