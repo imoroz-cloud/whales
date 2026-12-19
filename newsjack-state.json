@@ -13,8 +13,8 @@
   },
   "cointelegraph": {
     "initialized": true,
-    "lastSeenId": "2134098998503870683",
-    "avgEngagement": 105.79820318001737,
+    "lastSeenId": "2134114098040209712",
+    "avgEngagement": 135.25874222601215,
     "lastAlertUnix": 1793221644
   },
   "theblockco": {
@@ -49,8 +49,8 @@
   },
   "lookonchain": {
     "initialized": true,
-    "lastSeenId": "2133799814232248328",
-    "avgEngagement": 77.74450340243277,
+    "lastSeenId": "2134112634782048752",
+    "avgEngagement": 116.82115238170294,
     "lastAlertUnix": 1793185645
   },
   "hupzy_agent": {
@@ -176,7 +176,7 @@
     "avgEngagement": 1123.9099999999999
   },
   "__meta": {
-    "lastCheckUnix": 1797646078
+    "lastCheckUnix": 1797649686
   },
   "bitcoinarchive": {
     "initialized": true,
@@ -337,8 +337,8 @@
   },
   "moonpay": {
     "initialized": true,
-    "lastSeenId": "2134098803552850007",
-    "avgEngagement": 327.86250893324024,
+    "lastSeenId": "2134110867146907828",
+    "avgEngagement": 307.50375625326814,
     "lastAlertUnix": 1793131670
   },
   "houdiniswap": {
