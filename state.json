@@ -254,9 +254,19 @@
       "2ex2uPKoV3rm2nqytdswCidQcwNnN7S7AeqShF25BEPYiXkx9YKfDXuDXjwsxrWxmabP9p8pGnDxX638pGFamHpt",
       "26qpkuMapBz7hcPsyVR69naXqc2tvWBGhhEoDRthoFtBgMdHmsBi25SXzLJceY9emoVtNzNcX7JRTznYduW2nSdj",
       "5aybDdmS6bHTQCjocbRo4PVwnR6mFnKuP1KqEkMG5rqKd4DjiLEdQtP9i9PaUaxwJTTu58BNTzEb2r2C13mgFFLh",
-      "211eTqWqmqkcWbYzJCrCWuK9TvEZwg2p6ptBbGZviPpTMwbqfVmSaTP1cHhgJvb6VoVNfRVmhZPLusXMWt122B1a"
+      "211eTqWqmqkcWbYzJCrCWuK9TvEZwg2p6ptBbGZviPpTMwbqfVmSaTP1cHhgJvb6VoVNfRVmhZPLusXMWt122B1a",
+      "27JcVZ9PnH2k6RG9HRwCQBemvi27MV7p63C2CZ26BeG4tzSxNkPnF1GPCnSnbNstom3fJYrH2dE8UCBAB3u3ASJg",
+      "3jgnTngXUJ27tyDsEa94qY95yyQiyEd7cWGAAeHzxnvN3dWQ76TqhaVSp15GBQ5U4Cakwumr6P3zLteC1UavRKPT",
+      "5wDEJvDUZPtermWrJQbpDvNmUg1U7Sa9YVDxCwwiDe1g6UMxAdw35K9uqs6cBNXm2spr2fsdVLomff5gXkTKzaV2"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 18060.255785111633,
+        "tokenAmount": 1943612.82986876,
+        "txHash": "3jgnTngXUJ27tyDsEa94qY95yyQiyEd7cWGAAeHzxnvN3dWQ76TqhaVSp15GBQ5U4Cakwumr6P3zLteC1UavRKPT",
+        "timestamp": "2026-12-19T07:40:42Z"
+      }
+    ]
   },
   "SHIB": {
     "initialized": true,
@@ -1652,7 +1662,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x157739830b771c6c9d6f84eb7411901ec0282c33115857ff68539a7405da7714",
       "0x53d8fa897408af8d4af0f9ce385b3e457d56e59fd09154cf1cd2491a7b9b56b6",
       "0x07c0af6f397fb7d68ba0e888ab14177598ad1c8e438691338aed57054bc7b038",
       "0xc1e97db6e798cf0782de624ea2fdf32a615f4fbfa7f9bfc8ce70eb739063e012",
@@ -1951,7 +1960,8 @@
       "0x4add390c527df6f49abe0324fc362a84e90a42771dec2b43fdc0e05171beeff4",
       "0xb54cc545cc618e6b04bf22ea104d652a6945bd8a43c75362e2f29cc2fe875770",
       "0x9367bca237c14c5169cefe151c15a5417bf5974d9513cb4753fd650c032f992d",
-      "0x50576b2566c10cf6761fc8ad9e3f83120ddb3df8d750bae0d620cc93b0f1e0c0"
+      "0x50576b2566c10cf6761fc8ad9e3f83120ddb3df8d750bae0d620cc93b0f1e0c0",
+      "0x3ba9a1b2468a34662f926f6d65bde1c3861fa043b9cb9a0bc34812043f81c026"
     ],
     "pending": [
       {
@@ -1959,6 +1969,12 @@
         "tokenAmount": 1451896739.80121,
         "txHash": "0x50576b2566c10cf6761fc8ad9e3f83120ddb3df8d750bae0d620cc93b0f1e0c0",
         "timestamp": "2026-12-19T07:28:59Z"
+      },
+      {
+        "usd": 6718.69853864347,
+        "tokenAmount": 1593986892.4727,
+        "txHash": "0x3ba9a1b2468a34662f926f6d65bde1c3861fa043b9cb9a0bc34812043f81c026",
+        "timestamp": "2026-12-19T07:34:59Z"
       }
     ]
   },
