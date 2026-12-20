@@ -1657,7 +1657,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0x90bbefc2d59661b298b30fb47a76a8dfa6c9ca515a95a35822baa3472cb01ef8",
       "0x0783fae7d0b2ff0fcca7d7f25d202243b7f7ceb33918d6e452ac937c9794312c",
       "0xd728171e8ece7e8a38abf5ad6e089a7b4e4a0425f608c93572088c728dadee7c",
       "0xabe4ebf30a0b37f47ca28ac7a9acf6b539684c1b7df3bb3b35f39970bc16df11",
@@ -1956,28 +1955,10 @@
       "0xe64535b0f2fe2f8a6f3048b15bbece3c480a2605a4e710fa42343f14b8de4e71",
       "0xff0557167b21020840643aa3d71a7042ba4b92e8b6278cf0ca1472d7660afa8e",
       "0xfe013ba1ac61bbf36eaf9ee2dcb097d91bdac877d71c5c005a452ed942cee1f7",
-      "0x9b61d9e7941fbade8fa8d57d3690076905cc15bc6035651fad726527e2b4ebe6"
+      "0x9b61d9e7941fbade8fa8d57d3690076905cc15bc6035651fad726527e2b4ebe6",
+      "0xa85fef836e5557360ee1239c6f09977b6acfb7d6257e6a1713d7f54138fa281c"
     ],
-    "pending": [
-      {
-        "usd": 11868.0629993825,
-        "tokenAmount": 2869653910.97586,
-        "txHash": "0xc1394a79f8321b0614d6c7f294d93e4b1faeb11c9f683268b9b43a3bd8fa15d3",
-        "timestamp": "2026-12-20T13:23:47Z"
-      },
-      {
-        "usd": 9401.38197677438,
-        "tokenAmount": 2264831209.73704,
-        "txHash": "0xe64535b0f2fe2f8a6f3048b15bbece3c480a2605a4e710fa42343f14b8de4e71",
-        "timestamp": "2026-12-20T14:00:11Z"
-      },
-      {
-        "usd": 6624.34916756517,
-        "tokenAmount": 1593296372.43058,
-        "txHash": "0xff0557167b21020840643aa3d71a7042ba4b92e8b6278cf0ca1472d7660afa8e",
-        "timestamp": "2026-12-20T14:00:59Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
@@ -2074,7 +2055,8 @@
       "0x4e62130af1c280c6a0834ced9dc4d440165d784b56e2b3a02d8142e9796d3472",
       "0xd1158ba4cdaacc39a9510c4dd99d5743a70858226ea9d7f3056c2989de1419de",
       "0xc1c2b905d78cf58b3b63967d39801e11321d879d216e36e6b4991fc40ca4079a",
-      "0x2cb3ebd60ab3659d6f9fffd8cb79e9a25bd8ae06f5ad8750fbb4704fd260223e"
+      "0x2cb3ebd60ab3659d6f9fffd8cb79e9a25bd8ae06f5ad8750fbb4704fd260223e",
+      "0x06f50c325f309d9b78ab252587c7b3f85dae0d73bddff41bb26bda5214a216f6"
     ],
     "pending": []
   },
