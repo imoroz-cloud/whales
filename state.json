@@ -1317,14 +1317,7 @@
       "0x85eaf475654891160f78b241a5a1ca86fd894a68e64335bed3569eeaab72dbf0",
       "0x5353a9a06ba2cb06a191a7cb9afca269b5b6b2afb041a5b1dbbc0037e02ef3db"
     ],
-    "pending": [
-      {
-        "usd": 4487.41856457196,
-        "tokenAmount": 21106056576067.8,
-        "txHash": "0x5353a9a06ba2cb06a191a7cb9afca269b5b6b2afb041a5b1dbbc0037e02ef3db",
-        "timestamp": "2026-12-22T15:03:45Z"
-      }
-    ]
+    "pending": []
   },
   "ZBCN": {
     "initialized": true,
