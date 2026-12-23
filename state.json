@@ -2066,14 +2066,7 @@
       "0xcf919ab8fe3aa6a3ae6f4d90249070b492b592ff50c766a993d119b79d46a68d",
       "0x0963da370783f5785654d13c365fe8fd7dcfdbf73cb8b9002714c1d0e083a312"
     ],
-    "pending": [
-      {
-        "usd": 9940.79612986224,
-        "tokenAmount": 982308657534.416,
-        "txHash": "0x0963da370783f5785654d13c365fe8fd7dcfdbf73cb8b9002714c1d0e083a312",
-        "timestamp": "2026-12-22T21:16:35Z"
-      }
-    ]
+    "pending": []
   },
   "WIF": {
     "initialized": true,
