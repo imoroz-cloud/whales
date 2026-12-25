@@ -583,8 +583,6 @@
   "PENGU": {
     "initialized": true,
     "seenHashes": [
-      "3C8uJQM2hZg3MAfFHw6uRophT5B1JfEzo3wqSei8rRwGmMsEb5PoEHrPiyC63orqMvqz7rA8j2yP5jZsjpdRxTEV",
-      "4DQ8bgVG4cmin6MYFpopMFq2sivuNqRwYtQzgKakyoL8thydScANKr31duMFwXKCQhUXGrFtTk4ZkBoiUswNU51u",
       "3USAFt91NGNsL1267zHyyTyxFkRRKxhnMuEL916j625ngDURjrqKNQgGLN9UwC5jzDiJPzhuATrHCxRgMiBBzWDo",
       "4jYwJZFCNbuWra7y5UWn1VqXtgp3ob5rMCUfGKCtQUvgABBtQJPSkfA3mFRjm2AvyghAfUz7ecsUkyUs5ogysbvJ",
       "2JWQVs26JJtqSnwyyxXmGXW9bPLsbtQNw29Q9zf1fUzw7uhYweCaGbg3EveeoxtbxMaeismhS51rX1Ffmy1db1Zq",
@@ -882,9 +880,18 @@
       "2faNrLcJLdSyWMco2EjHiAa3A4Z9ttvejirkK17d8AyytEUAoEbBh4vJ1rK8oGwTp7p6hAhS6RyiPcgH32B4NYHQ",
       "5ZxjwXJTCvJ3ksGdB3h9eTLTkmZcAShdYhqPyME8dpHsmNTTr8dGagWZUmzKUXvPSzwSKaaKjr1wvSNNFKJ7eR2Y",
       "Tv2ofSm1fmBtZc2isXVDq3ofQQ9hPyjxLUnbFhfSHbGzgKMs1gfSWDfDY24vcY5FsUfFSH44XzEHDsra3aZzv5Y",
-      "5qPhkeHqK59DthXWL3n77EdeT22uAX7YcCaVevEQN9BtwSLjywnVPgJ2cu5ydn3UqsADHPwLxBbfA3wT4V7RNrYU"
+      "5qPhkeHqK59DthXWL3n77EdeT22uAX7YcCaVevEQN9BtwSLjywnVPgJ2cu5ydn3UqsADHPwLxBbfA3wT4V7RNrYU",
+      "2gyj9KPQQbou47RFNHHYpJ3pDTsFxDW7PzLxw1ppATagMHNGggwAZBAsaE5oRE9SwtTGudiwPhqmtMSaNxqAgsK4",
+      "2sqsieNRC1FZXXjKgUymRKxYem5EAdFHzjAJNX9yvzueReLooN3YFgop4R9tZvvhUHk8wC22EsbXnjM8ac3PZtqc"
     ],
-    "pending": []
+    "pending": [
+      {
+        "usd": 6774.653801536599,
+        "tokenAmount": 2015707.979596,
+        "txHash": "2sqsieNRC1FZXXjKgUymRKxYem5EAdFHzjAJNX9yvzueReLooN3YFgop4R9tZvvhUHk8wC22EsbXnjM8ac3PZtqc",
+        "timestamp": "2026-12-25T14:05:24Z"
+      }
+    ]
   },
   "APU": {
     "initialized": true,
