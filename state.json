@@ -1956,14 +1956,7 @@
       "0x5f279b969b77fdfebd2560a2e8cc24ba2b23d00e6ee01f891f1118742896d8cf",
       "0x3dd62ef1b1e58bb738a88ae76b76298d69324d68c0488644e2b2aaa625a79f77"
     ],
-    "pending": [
-      {
-        "usd": 8095.8930557819,
-        "tokenAmount": 2092108396.23539,
-        "txHash": "0x5f279b969b77fdfebd2560a2e8cc24ba2b23d00e6ee01f891f1118742896d8cf",
-        "timestamp": "2026-12-27T18:19:23Z"
-      }
-    ]
+    "pending": []
   },
   "ELON": {
     "initialized": true,
