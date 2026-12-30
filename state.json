@@ -2335,14 +2335,7 @@
       "0x7501a81e39621db5fcb6b00a5615fd69fce311ac345bf5b06791d58a71103921",
       "0x88919bd26122a8e57c8b8b2888dd1118f9fd03620302439c3cc2d0db8c115718"
     ],
-    "pending": [
-      {
-        "usd": 14498.220343814,
-        "tokenAmount": 296855994825.979,
-        "txHash": "0x88919bd26122a8e57c8b8b2888dd1118f9fd03620302439c3cc2d0db8c115718",
-        "timestamp": "2026-12-29T20:42:11Z"
-      }
-    ]
+    "pending": []
   },
   "ADI": {
     "initialized": true,
