@@ -583,7 +583,6 @@
   "PENGU": {
     "initialized": true,
     "seenHashes": [
-      "v1SJUwhYgWUNV4Sp3TT2z4kWYrGPV8ViLuAmX42px7WbWeFDCodNhCPqnqUAWbDRbjYDetAFpQSfgrDLpJibEBw",
       "3492bwgevWTgJrmX9gaNpvh22yBsce64E3fWUNqrURevXHiEsgKemENDkgfukiBcpTCLB3uaZ3RBkovgE9JnE9kx",
       "5rmmw4NvcheG83fz2U43JYi66VureqdrkUsKG9wKJTUrssNWFSzscK2qrhdZjwn3T1fgiSPW9VuEn9CAypyfwxDB",
       "3HKxGProHY9zhcg3pS5rEL9yubJLCLJkHu6ZxGWMAnrUi4vVqnYmgm1ycmj1k9SyiL9dteJRBqXamX4q3N7JDAbV",
@@ -882,7 +881,8 @@
       "26F4Ao5T4877UwKrAh14WbzEkSuwbCLjZvdqqeuyBH2kvHFDKnfwwaeRJvVugz6TdtQych4ayVGLyPaEm7TPqWnd",
       "4mrNVz5YuUE8yBXhnhKGYNJZkhWnBHoWHHt2v44Wff9qEvGA7DgBapMktxWML3YEQNU6Ei7QDRyFyD1zmMQuSHAx",
       "4YXSD6bYcMUKKeY2wUedbpCSyGPyYANMTbRvy9hVP9njTBBsWXbyXD7m4hTs787tgWbBY4sUaofDqWCKZECedVPG",
-      "2dKAcCBhkAsfndSxwFoTfu6rZHPmYyZooDNMmeQPpgwgSx1XS2AJ5N5UF8LtWMdjqNH9U8ur2Dd5ERbLWQ63a2dQ"
+      "2dKAcCBhkAsfndSxwFoTfu6rZHPmYyZooDNMmeQPpgwgSx1XS2AJ5N5UF8LtWMdjqNH9U8ur2Dd5ERbLWQ63a2dQ",
+      "5Sh2QTddi5ihePVaxtpLBzP61F6WSVzbKeZqKLQQfhFUTriMHLCvCmaLp5Jb9sm8c7Sbc4XABRBo6yFFLuNASJGi"
     ],
     "pending": [
       {
@@ -890,6 +890,12 @@
         "tokenAmount": 1647384.904599,
         "txHash": "2dKAcCBhkAsfndSxwFoTfu6rZHPmYyZooDNMmeQPpgwgSx1XS2AJ5N5UF8LtWMdjqNH9U8ur2Dd5ERbLWQ63a2dQ",
         "timestamp": "2026-12-30T07:33:23Z"
+      },
+      {
+        "usd": 6566.780511120908,
+        "tokenAmount": 1793943.955987,
+        "txHash": "5Sh2QTddi5ihePVaxtpLBzP61F6WSVzbKeZqKLQQfhFUTriMHLCvCmaLp5Jb9sm8c7Sbc4XABRBo6yFFLuNASJGi",
+        "timestamp": "2026-12-30T07:53:39Z"
       }
     ]
   },
