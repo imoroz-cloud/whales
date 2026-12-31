@@ -583,7 +583,6 @@
   "PENGU": {
     "initialized": true,
     "seenHashes": [
-      "1FfisvosXxezTpcpDxQY2ufkfzH74LYr4Ajf5B3DmQtDgrmzEsXCPyS9bmK1qmAbfSfHrh8zAgWankBPwMSAmXD",
       "4pyZ2rRD6NCRaycm9NuC8m9mWgf86tCZ4E7xAfR6CkYMiMozxqVzPMgqWJTL9nKapgYgNHLGPmqTQgFFSS3CvSM3",
       "zZK9BdLLq9TTsVEhj1MvNzwkXH8PtLhAeaKFRcUeqF6JEuLgMjZpAg9W3HvETwJ23ndrKZvDSPZBmyWFjEpeqDr",
       "CNHRNAS3BMk8qwWZwXJM8TZvN6FyWE5VUKFVLMNBNTTuvUtCfjz7yH2UEypeP4HrdXEp6XvraeQPiYZNdhJfnF9",
@@ -882,28 +881,10 @@
       "5HiCguDti2Umyo35qJJuQAY3nQmHWd7MjYNLFWrRmsRuhSb4HXxuCmLYnyeqBJeYrPuXn2akUmN7LmwGhdroypUL",
       "5VXYiJYvzKSssxZvkjdj51obWn5KcRipwn6Dnxo1j8rJshoV4EgXSvVLw7PYWBSUmv6S9aEAuNkTLEihYjbWBg4w",
       "67X9RMVcUpjgjKe6UrWkTLS62Hrw4en52uoka4fpJeHyBEgWrVKov6EVXgaz72JCG213hYsjDv1kGaGLsc6ddqoM",
-      "3DTwiGynoD8NogqcPTajGGDE6AAgor6ZrbTKNLV38HvbmnvgUJUMiHPPEVkVSHstHtdkKNX1uj1rrpVsWY5pWRLW"
+      "3DTwiGynoD8NogqcPTajGGDE6AAgor6ZrbTKNLV38HvbmnvgUJUMiHPPEVkVSHstHtdkKNX1uj1rrpVsWY5pWRLW",
+      "4kU26ZBqVX9PxBpeLrMw9WzLNjP1ndcCKteAp4g3XqFNVFdtrMaXBrpYobH3f2L4bCSKX1sMcA64PfvqKUxYigcX"
     ],
-    "pending": [
-      {
-        "usd": 5074.453240614747,
-        "tokenAmount": 1465658.734944,
-        "txHash": "bmgh9rtiUiBDYCEMRdAKeMUtDkN6usLo9jH99ppixM9RT3icHkkdogFiEBnH2jJGSnpLyBvG3xMUMndaGLu8Mfg",
-        "timestamp": "2026-12-30T20:01:16Z"
-      },
-      {
-        "usd": 5999.693604484767,
-        "tokenAmount": 1702953.320964,
-        "txHash": "5HiCguDti2Umyo35qJJuQAY3nQmHWd7MjYNLFWrRmsRuhSb4HXxuCmLYnyeqBJeYrPuXn2akUmN7LmwGhdroypUL",
-        "timestamp": "2026-12-30T22:17:04Z"
-      },
-      {
-        "usd": 5125.77336946011,
-        "tokenAmount": 1418132.116096,
-        "txHash": "3DTwiGynoD8NogqcPTajGGDE6AAgor6ZrbTKNLV38HvbmnvgUJUMiHPPEVkVSHstHtdkKNX1uj1rrpVsWY5pWRLW",
-        "timestamp": "2026-12-31T00:31:32Z"
-      }
-    ]
+    "pending": []
   },
   "APU": {
     "initialized": true,
@@ -1683,9 +1664,6 @@
   "PEPE": {
     "initialized": true,
     "seenHashes": [
-      "0xd29a1c37d4a24e33af7f24b2d417d1bad886e7e94efba0578cb37871b4717ce9",
-      "0x8277ce37c38b753125c69113e2f969c5414dcfd53e8d471e7e442f04e6352378",
-      "0x6089b2edb69d78d04ed7811496d77feb8aec8daaf5382033f16dd5390a5fad88",
       "0xfafcc47ad0baa5cbeddad70b5116f6edd867fd927f8eb8ea4c8e071d068a1e43",
       "0x7284cecd9414269204342222c4a49191cb2fa9d78c5a1753039952a29ed30df1",
       "0x2b7ee7454bb6fdd810a5524f4ac25b7a73cf3ca5d2dc5de2d323f484e6a5ac7d",
@@ -1982,7 +1960,10 @@
       "0xab8a6791401a93cdb5597156f325046ac6ade75afdf0b87f18b82b83af762e51",
       "0xa148c64cac5a9a972ad6079375046efb19a97c2037d22c7d77192121f058f82d",
       "0x96052c132ff1194844739e6f67dd3eb4479ab2aef631ed19d2818619ffb03dbf",
-      "0x9e7af9bd3a69af92e93c84068fd30d888e088fb8b3a6a226a36d4f1b7647dd5b"
+      "0x9e7af9bd3a69af92e93c84068fd30d888e088fb8b3a6a226a36d4f1b7647dd5b",
+      "0x33fcc3392031972e6b8068f83c262672a7d47aa94e84a25e576bbcc36a2b43a6",
+      "0xcc145ec9ca0bf28fa4ed1de1e8c93daa2a5355f6c5f02d1f7ce099d75886ce64",
+      "0xf66072893198e2080875ffb63554112b8398be032ca695f57c7e932119bb00d1"
     ],
     "pending": [
       {
@@ -2112,7 +2093,8 @@
       "0x85b5fc0ca2c2bcde411ff6bbf793ae8c68ecebe66d8b332fd320e4db2607ad73",
       "0xae863fb094382a7906fd8a6848f44d31cd36c5aeed2bb7b8325d360a832dc380",
       "0xd4caa0366c241379afaddae266c52facd5a60de69e8b6d38d44f106c196549a1",
-      "0xb7c4c4fc0cdcd42f4709ff50002150031563d6c63b0c081b3eac9675470f390c"
+      "0xb7c4c4fc0cdcd42f4709ff50002150031563d6c63b0c081b3eac9675470f390c",
+      "0xc98598438d5226a6252196b1435c7bf3a95373c2ad8ee59283d01e8f63ccdd85"
     ],
     "pending": []
   },
